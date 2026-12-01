@@ -1,4 +1,4 @@
-# Mida — your week of meals, inside your budget
+# Mida: your week of meals, inside your budget
 
 Mida plans a full week of meals around what you actually spend, using real
 Moroccan store prices. Tell it your weekly budget and where you shop, and it
