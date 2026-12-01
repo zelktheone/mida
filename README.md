@@ -1,65 +1,63 @@
-# Mida — ميدة
+# Mida — your week of meals, inside your budget
 
-**Your week of meals, inside your budget — priced for Moroccan stores.**
+Mida plans a full week of meals around what you actually spend, using real
+Moroccan store prices. Tell it your weekly budget and where you shop, and it
+builds the week, adds up the cost of every meal, and writes your shopping
+list for you.
 
-NeatEat plans a week of meals around your supermarket budget, but it has no
-Moroccan stores and no Moroccan prices. Mida is the same idea built for here:
-pick your store (Marjane, Carrefour, BIM, or souk prices), set a weekly budget
-in dirhams, and get a week of real Moroccan meals plus one shopping list priced
-from that store — with Friday couscous on Friday.
+Prices cover **Marjane, Carrefour, BIM and the souk**, checked on
+1 December 2026. Every price in the app is an estimate, and you can correct
+any of them: tap "I paid..." on the Prices screen and Mida will use your
+price from then on.
 
-- **Local-first.** No account, no backend, no tracking. Everything lives on
-  your phone and works offline.
-- **Honest prices.** Every price is a dated estimate; tap any price, tell the
-  app what you really paid, and your price wins from then on.
-- **Halal by construction.** No pork, no alcohol, anywhere in the recipe base.
-- **Languages from day one.** English (default), French, Arabic with full RTL,
-  and Tamazight in Tifinagh — not as an afterthought.
-- **Free core.** The week plan and the priced list are the product, not a
-  paywall teaser.
+## Download
 
-## Status
+**Android:** download the APK and install it.
 
-v1 in testing. Web preview and Android APK are built from this repo by CI.
-Google Play and App Store releases come when the project takes its store
-accounts (Play: $25 once; Apple: $99/year — see `docs/03-architecture.md`).
+- [Download Mida for Android (APK)](https://github.com/zelktheone/mida/releases/latest/download/mida.apk)
 
-## Read the studies first
+Open the file on your phone and allow installs from your browser if Android
+asks. That is all, no account, no sign-up.
 
-- [`docs/01-research-study.md`](docs/01-research-study.md) — NeatEat teardown,
-  competitors, Moroccan price sources, the gap.
-- [`docs/02-design-study.md`](docs/02-design-study.md) — personas, flows,
-  screens, the "Night kitchen" design system.
-- [`docs/03-architecture.md`](docs/03-architecture.md) — Flutter, the budget
-  engine, the price strategy, release costs.
+**iPhone:** this is a test build, not yet on the App Store.
 
-## Build it
+- [Download the iPhone test package (IPA)](https://github.com/zelktheone/mida/releases/latest/download/mida-ios-unsigned.ipa)
 
-```bash
-cd app
-flutter pub get
-flutter test          # engine tests: budget, exclusions, Friday couscous
-flutter run           # on a device or emulator
-flutter build apk --release
-flutter build web
-```
+The iPhone package is unsigned, so it cannot be installed by tapping it.
+It installs with a free tool such as AltStore or SideStore, which signs it
+with your own Apple ID. An App Store version will come later.
 
-The iOS build needs no Mac on your desk: it runs on GitHub Actions macOS
-runners (`.github/workflows/build.yml`); signing for the App Store needs an
-Apple Developer account.
+**No install at all:** try Mida in your browser at
+[mida-3yx.pages.dev](https://mida-3yx.pages.dev).
 
-## Data
+## What Mida does
 
-Seed data lives in `app/assets/seed/`:
+- Builds a week of breakfasts, lunches and dinners inside your budget,
+  and shows the cost of every single meal before you shop.
+- Friday lunch is couscous, the way it should be.
+- Writes one shopping list for the whole week, grouped by aisle, with
+  whole packs and the real till total, ready to tick off in the store
+  or share to WhatsApp.
+- Swaps any meal you do not like for another one that still fits
+  the budget, and suggests recipes you have not tried yet.
+- Respects what your household does not eat: exclude any ingredient
+  and it never appears.
+- Works in English, French and Arabic, with Tamazight (Tifinagh)
+  for the main screens. Arabic is fully right-to-left.
+- Every recipe is Moroccan-first and halal: no pork and no alcohol,
+  ever, in the recipe base.
+- Food photos are real photos, not generated images. Credits are
+  listed in the app under Settings, Photo credits.
+- No account, no ads, no tracking. Your budget, your prices and your
+  week stay on your phone.
 
-- `ingredients.json` — 72 ingredients, EN/FR/AR names, pack sizes, aisles.
-- `prices.json` — per-pack MAD prices for Marjane, Carrefour, BIM and souk
-  price levels, with a `checkedOn` date. Seeded from retailer catalogues and
-  observed prices (sources in the research study). Estimates, labelled as such.
-- `recipes.json` — 35 hand-written Moroccan-first recipes with ingredients in
-  grams and steps in EN/FR/AR. No AI-generated recipes.
+## This is a test version
+
+Mida is new and still being tested. Prices are estimates from December
+2026 and will drift; if a price looks wrong, correct it in the app,
+that is what the Prices screen is for. If something breaks or a recipe
+feels off, that is exactly the feedback that helps.
 
 ## License
 
-MIT. The dirham prices and recipes are data contributions — corrections
-welcome, with a source.
+MIT. Made in Morocco.
