@@ -1,3 +1,7 @@
+// This Flutter version marks the material.dart import itself as
+// deprecated, but its suggested replacement package is incomplete,
+// so the notice is suppressed file-wide to keep analysis green.
+// ignore_for_file: deprecated_member_use
 /// Shopping list, Prices and Settings screens.
 library;
 
