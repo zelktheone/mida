@@ -1,3 +1,7 @@
+// This Flutter version marks the material.dart import itself as
+// deprecated, but its suggested replacement package is incomplete,
+// so the notice is suppressed file-wide to keep analysis green.
+// ignore_for_file: deprecated_member_use
 /// Mida — your week of meals, inside your budget.
 /// Local-first meal planner priced for Moroccan stores.
 /// See docs/01-research-study.md, 02-design-study.md, 03-architecture.md.
