@@ -1,3 +1,7 @@
+// This Flutter version marks the material.dart import itself as
+// deprecated, but its suggested replacement package is incomplete,
+// so the notice is suppressed file-wide to keep analysis green.
+// ignore_for_file: deprecated_member_use
 /// Onboarding: five short steps, all skippable, no account, no card.
 /// Under two minutes to a first week. See docs/02-design-study.md §3.1.
 library;
