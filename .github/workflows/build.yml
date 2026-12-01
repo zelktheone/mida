@@ -6,6 +6,9 @@ on:
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   android-and-web:
     runs-on: ubuntu-latest
@@ -57,3 +60,48 @@ jobs:
         with:
           name: mida-ipa-unsigned
           path: mida-unsigned.ipa
+
+  publish:
+    # Publishes the built packages as a GitHub Release for users, then
+    # strips the source tree so the public repo is only the user README
+    # plus the releases. The full source stays in the author's local
+    # copy and can be re-uploaded at any time. Runs only on main pushes
+    # and manual runs, after both builds succeed.
+    if: github.event_name != 'pull_request'
+    needs: [android-and-web, ios-unsigned-ipa]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: mida-apk
+          path: release
+      - uses: actions/download-artifact@v4
+        with:
+          name: mida-ipa-unsigned
+          path: release
+      - name: Name the packages for users
+        run: |
+          mv release/app-release.apk release/mida.apk
+          mv release/mida-unsigned.ipa release/mida-ios-unsigned.ipa
+      - name: Publish the release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v2.1.0
+          name: Mida v2.1.0 (test build)
+          body: |
+            Test build of Mida, the meal planner for Morocco.
+
+            Android: download mida.apk and install it on your phone.
+            iPhone: mida-ios-unsigned.ipa is an unsigned test package;
+            it installs with AltStore or SideStore, not by tapping it.
+          files: |
+            release/mida.apk
+            release/mida-ios-unsigned.ipa
+      - name: Leave only the user README in the repo tree
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git rm -r -q app docs tools .github .gitignore || true
+          git commit -m "Public face: user README and releases only" || exit 0
+          git push
