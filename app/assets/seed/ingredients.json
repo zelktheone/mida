@@ -1,0 +1,796 @@
+{
+ "ingredients": [
+  {
+   "id": "oil_table",
+   "name": {
+    "en": "Table oil",
+    "fr": "Huile de table",
+    "ar": "زيت المائدة"
+   },
+   "unit": "ml",
+   "packSize": 1000,
+   "aisle": "dry"
+  },
+  {
+   "id": "oil_olive",
+   "name": {
+    "en": "Olive oil",
+    "fr": "Huile d'olive",
+    "ar": "زيت الزيتون"
+   },
+   "unit": "ml",
+   "packSize": 1000,
+   "aisle": "dry"
+  },
+  {
+   "id": "flour",
+   "name": {
+    "en": "Wheat flour",
+    "fr": "Farine de blé",
+    "ar": "دقيق القمح"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "dry"
+  },
+  {
+   "id": "finot",
+   "name": {
+    "en": "Finot (durum flour)",
+    "fr": "Finot",
+    "ar": "فينو"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "dry"
+  },
+  {
+   "id": "couscous",
+   "name": {
+    "en": "Couscous grain",
+    "fr": "Couscous",
+    "ar": "كسكس"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "dry"
+  },
+  {
+   "id": "rice",
+   "name": {
+    "en": "White rice",
+    "fr": "Riz blanc",
+    "ar": "أرز أبيض"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "dry"
+  },
+  {
+   "id": "pasta",
+   "name": {
+    "en": "Short pasta",
+    "fr": "Pâtes courtes",
+    "ar": "معكرونة"
+   },
+   "unit": "g",
+   "packSize": 500,
+   "aisle": "dry"
+  },
+  {
+   "id": "vermicelli",
+   "name": {
+    "en": "Vermicelli",
+    "fr": "Vermicelle",
+    "ar": "شعرية"
+   },
+   "unit": "g",
+   "packSize": 500,
+   "aisle": "dry"
+  },
+  {
+   "id": "lentils",
+   "name": {
+    "en": "Lentils",
+    "fr": "Lentilles",
+    "ar": "عدس"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "dry"
+  },
+  {
+   "id": "chickpeas",
+   "name": {
+    "en": "Chickpeas",
+    "fr": "Pois chiches",
+    "ar": "حمص"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "dry"
+  },
+  {
+   "id": "white_beans",
+   "name": {
+    "en": "White beans",
+    "fr": "Haricots blancs",
+    "ar": "لوبيا بيضاء"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "dry"
+  },
+  {
+   "id": "split_peas",
+   "name": {
+    "en": "Split peas",
+    "fr": "Pois cassés",
+    "ar": "جلبانة مكسر"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "dry"
+  },
+  {
+   "id": "oats",
+   "name": {
+    "en": "Oat flakes",
+    "fr": "Flocons d'avoine",
+    "ar": "شوفان"
+   },
+   "unit": "g",
+   "packSize": 500,
+   "aisle": "dry"
+  },
+  {
+   "id": "sugar",
+   "name": {
+    "en": "Sugar",
+    "fr": "Sucre",
+    "ar": "سكر"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "dry"
+  },
+  {
+   "id": "tea_green",
+   "name": {
+    "en": "Green tea",
+    "fr": "Thé vert",
+    "ar": "أتاي"
+   },
+   "unit": "g",
+   "packSize": 200,
+   "aisle": "dry"
+  },
+  {
+   "id": "coffee",
+   "name": {
+    "en": "Ground coffee",
+    "fr": "Café moulu",
+    "ar": "قهوة مطحونة"
+   },
+   "unit": "g",
+   "packSize": 250,
+   "aisle": "dry"
+  },
+  {
+   "id": "tomato_conc",
+   "name": {
+    "en": "Tomato concentrate",
+    "fr": "Concentré de tomate",
+    "ar": "مركز الطماطم"
+   },
+   "unit": "g",
+   "packSize": 140,
+   "aisle": "dry"
+  },
+  {
+   "id": "tomato_passata",
+   "name": {
+    "en": "Tomato passata",
+    "fr": "Coulis de tomate",
+    "ar": "صلصة طماطم"
+   },
+   "unit": "g",
+   "packSize": 400,
+   "aisle": "dry"
+  },
+  {
+   "id": "tuna",
+   "name": {
+    "en": "Tuna (tin)",
+    "fr": "Thon en boîte",
+    "ar": "تونة معلبة"
+   },
+   "unit": "g",
+   "packSize": 80,
+   "aisle": "dry"
+  },
+  {
+   "id": "jam",
+   "name": {
+    "en": "Jam",
+    "fr": "Confiture",
+    "ar": "مربى"
+   },
+   "unit": "g",
+   "packSize": 430,
+   "aisle": "dry"
+  },
+  {
+   "id": "honey",
+   "name": {
+    "en": "Honey",
+    "fr": "Miel",
+    "ar": "عسل"
+   },
+   "unit": "g",
+   "packSize": 250,
+   "aisle": "dry"
+  },
+  {
+   "id": "dates",
+   "name": {
+    "en": "Dates",
+    "fr": "Dattes",
+    "ar": "تمر"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "dry"
+  },
+  {
+   "id": "almonds",
+   "name": {
+    "en": "Almonds",
+    "fr": "Amandes",
+    "ar": "لوز"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "dry"
+  },
+  {
+   "id": "raisins",
+   "name": {
+    "en": "Raisins",
+    "fr": "Raisins secs",
+    "ar": "زبيب"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "dry"
+  },
+  {
+   "id": "prunes",
+   "name": {
+    "en": "Prunes",
+    "fr": "Pruneaux",
+    "ar": "برقوق مجفف"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "dry"
+  },
+  {
+   "id": "olives",
+   "name": {
+    "en": "Green olives",
+    "fr": "Olives vertes",
+    "ar": "زيتون أخضر"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "dry"
+  },
+  {
+   "id": "yeast",
+   "name": {
+    "en": "Dry yeast",
+    "fr": "Levure sèche",
+    "ar": "خميرة"
+   },
+   "unit": "g",
+   "packSize": 100,
+   "aisle": "dry"
+  },
+  {
+   "id": "spice_cumin",
+   "name": {
+    "en": "Cumin",
+    "fr": "Cumin",
+    "ar": "كمون"
+   },
+   "unit": "g",
+   "packSize": 100,
+   "aisle": "dry"
+  },
+  {
+   "id": "spice_paprika",
+   "name": {
+    "en": "Paprika",
+    "fr": "Paprika",
+    "ar": "تحميرة"
+   },
+   "unit": "g",
+   "packSize": 100,
+   "aisle": "dry"
+  },
+  {
+   "id": "spice_turmeric",
+   "name": {
+    "en": "Turmeric",
+    "fr": "Curcuma",
+    "ar": "خرقوم"
+   },
+   "unit": "g",
+   "packSize": 100,
+   "aisle": "dry"
+  },
+  {
+   "id": "spice_cinnamon",
+   "name": {
+    "en": "Cinnamon",
+    "fr": "Cannelle",
+    "ar": "قرفة"
+   },
+   "unit": "g",
+   "packSize": 100,
+   "aisle": "dry"
+  },
+  {
+   "id": "spice_pepper",
+   "name": {
+    "en": "Black pepper",
+    "fr": "Poivre noir",
+    "ar": "إبزار"
+   },
+   "unit": "g",
+   "packSize": 100,
+   "aisle": "dry"
+  },
+  {
+   "id": "spice_ginger",
+   "name": {
+    "en": "Ground ginger",
+    "fr": "Gingembre moulu",
+    "ar": "سكينجبير"
+   },
+   "unit": "g",
+   "packSize": 100,
+   "aisle": "dry"
+  },
+  {
+   "id": "spice_ras",
+   "name": {
+    "en": "Ras el hanout",
+    "fr": "Ras el hanout",
+    "ar": "رأس الحانوت"
+   },
+   "unit": "g",
+   "packSize": 100,
+   "aisle": "dry"
+  },
+  {
+   "id": "eggs",
+   "name": {
+    "en": "Eggs",
+    "fr": "Œufs",
+    "ar": "بيض"
+   },
+   "unit": "pc",
+   "packSize": 12,
+   "aisle": "dairy"
+  },
+  {
+   "id": "milk_uht",
+   "name": {
+    "en": "UHT milk",
+    "fr": "Lait UHT",
+    "ar": "حليب معقم"
+   },
+   "unit": "ml",
+   "packSize": 1000,
+   "aisle": "dairy"
+  },
+  {
+   "id": "milk_fresh",
+   "name": {
+    "en": "Fresh milk",
+    "fr": "Lait frais",
+    "ar": "حليب طازج"
+   },
+   "unit": "ml",
+   "packSize": 500,
+   "aisle": "dairy"
+  },
+  {
+   "id": "lben",
+   "name": {
+    "en": "Lben (fermented milk)",
+    "fr": "Lben",
+    "ar": "لبن"
+   },
+   "unit": "ml",
+   "packSize": 1000,
+   "aisle": "dairy"
+  },
+  {
+   "id": "butter",
+   "name": {
+    "en": "Butter",
+    "fr": "Beurre",
+    "ar": "زبدة"
+   },
+   "unit": "g",
+   "packSize": 250,
+   "aisle": "dairy"
+  },
+  {
+   "id": "margarine",
+   "name": {
+    "en": "Margarine",
+    "fr": "Margarine",
+    "ar": "مارغرين"
+   },
+   "unit": "g",
+   "packSize": 250,
+   "aisle": "dairy"
+  },
+  {
+   "id": "cheese_portions",
+   "name": {
+    "en": "Cheese portions",
+    "fr": "Fromage en portions",
+    "ar": "جبن مثلثات"
+   },
+   "unit": "pc",
+   "packSize": 8,
+   "aisle": "dairy"
+  },
+  {
+   "id": "cheese_edam",
+   "name": {
+    "en": "Edam cheese",
+    "fr": "Edam",
+    "ar": "جبن أحمر"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "dairy"
+  },
+  {
+   "id": "yogurt",
+   "name": {
+    "en": "Plain yogurt",
+    "fr": "Yaourt nature",
+    "ar": "ياغورت طبيعي"
+   },
+   "unit": "pc",
+   "packSize": 4,
+   "aisle": "dairy"
+  },
+  {
+   "id": "chicken",
+   "name": {
+    "en": "Whole chicken",
+    "fr": "Poulet entier",
+    "ar": "دجاج كامل"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "meat"
+  },
+  {
+   "id": "beef",
+   "name": {
+    "en": "Beef (stewing)",
+    "fr": "Bœuf à mijoter",
+    "ar": "لحم بقري"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "meat"
+  },
+  {
+   "id": "beef_ground",
+   "name": {
+    "en": "Ground beef",
+    "fr": "Viande hachée",
+    "ar": "كفتة"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "meat"
+  },
+  {
+   "id": "lamb",
+   "name": {
+    "en": "Lamb",
+    "fr": "Agneau",
+    "ar": "لحم غنمي"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "meat"
+  },
+  {
+   "id": "sardines",
+   "name": {
+    "en": "Sardines",
+    "fr": "Sardines",
+    "ar": "سردين"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "meat"
+  },
+  {
+   "id": "white_fish",
+   "name": {
+    "en": "White fish",
+    "fr": "Poisson blanc",
+    "ar": "سمك أبيض"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "meat"
+  },
+  {
+   "id": "tomato",
+   "name": {
+    "en": "Tomatoes",
+    "fr": "Tomates",
+    "ar": "طماطم"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "produce"
+  },
+  {
+   "id": "onion",
+   "name": {
+    "en": "Onions",
+    "fr": "Oignons",
+    "ar": "بصل"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "produce"
+  },
+  {
+   "id": "potato",
+   "name": {
+    "en": "Potatoes",
+    "fr": "Pommes de terre",
+    "ar": "بطاطس"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "produce"
+  },
+  {
+   "id": "carrot",
+   "name": {
+    "en": "Carrots",
+    "fr": "Carottes",
+    "ar": "جزر"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "produce"
+  },
+  {
+   "id": "zucchini",
+   "name": {
+    "en": "Zucchini",
+    "fr": "Courgettes",
+    "ar": "قرع أخضر"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "produce"
+  },
+  {
+   "id": "pepper",
+   "name": {
+    "en": "Bell peppers",
+    "fr": "Poivrons",
+    "ar": "فلفل"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "produce"
+  },
+  {
+   "id": "green_beans",
+   "name": {
+    "en": "Green beans",
+    "fr": "Haricots verts",
+    "ar": "لوبيا خضراء"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "produce"
+  },
+  {
+   "id": "pumpkin",
+   "name": {
+    "en": "Pumpkin",
+    "fr": "Potiron",
+    "ar": "قرع أحمر"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "produce"
+  },
+  {
+   "id": "turnip",
+   "name": {
+    "en": "Turnips",
+    "fr": "Navets",
+    "ar": "لفت"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "produce"
+  },
+  {
+   "id": "cabbage",
+   "name": {
+    "en": "Cabbage",
+    "fr": "Chou",
+    "ar": "كرنب"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "produce"
+  },
+  {
+   "id": "eggplant",
+   "name": {
+    "en": "Eggplant",
+    "fr": "Aubergine",
+    "ar": "دنجال"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "produce"
+  },
+  {
+   "id": "cucumber",
+   "name": {
+    "en": "Cucumber",
+    "fr": "Concombre",
+    "ar": "خيار"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "produce"
+  },
+  {
+   "id": "lettuce",
+   "name": {
+    "en": "Lettuce",
+    "fr": "Laitue",
+    "ar": "خس"
+   },
+   "unit": "pc",
+   "packSize": 1,
+   "aisle": "produce"
+  },
+  {
+   "id": "lemon",
+   "name": {
+    "en": "Lemons",
+    "fr": "Citrons",
+    "ar": "ليمون"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "produce"
+  },
+  {
+   "id": "garlic",
+   "name": {
+    "en": "Garlic",
+    "fr": "Ail",
+    "ar": "ثوم"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "produce"
+  },
+  {
+   "id": "ginger_fresh",
+   "name": {
+    "en": "Fresh ginger",
+    "fr": "Gingembre frais",
+    "ar": "زنجبيل طازج"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "produce"
+  },
+  {
+   "id": "parsley",
+   "name": {
+    "en": "Parsley (bunch)",
+    "fr": "Persil (botte)",
+    "ar": "معدنوس"
+   },
+   "unit": "pc",
+   "packSize": 1,
+   "aisle": "produce"
+  },
+  {
+   "id": "coriander",
+   "name": {
+    "en": "Coriander (bunch)",
+    "fr": "Coriandre (botte)",
+    "ar": "قزبر"
+   },
+   "unit": "pc",
+   "packSize": 1,
+   "aisle": "produce"
+  },
+  {
+   "id": "mint",
+   "name": {
+    "en": "Mint (bunch)",
+    "fr": "Menthe (botte)",
+    "ar": "نعناع"
+   },
+   "unit": "pc",
+   "packSize": 1,
+   "aisle": "produce"
+  },
+  {
+   "id": "celery",
+   "name": {
+    "en": "Celery (bunch)",
+    "fr": "Céleri (botte)",
+    "ar": "كرافس"
+   },
+   "unit": "pc",
+   "packSize": 1,
+   "aisle": "produce"
+  },
+  {
+   "id": "khobz",
+   "name": {
+    "en": "Khobz (bread)",
+    "fr": "Khobz (pain)",
+    "ar": "خبز"
+   },
+   "unit": "pc",
+   "packSize": 1,
+   "aisle": "bakery"
+  },
+  {
+   "id": "bread_sliced",
+   "name": {
+    "en": "Sliced bread",
+    "fr": "Pain de mie",
+    "ar": "خبز التوست"
+   },
+   "unit": "g",
+   "packSize": 520,
+   "aisle": "bakery"
+  },
+  {
+   "id": "frozen_peas",
+   "name": {
+    "en": "Frozen peas",
+    "fr": "Petits pois surgelés",
+    "ar": "جلبانة مجمدة"
+   },
+   "unit": "g",
+   "packSize": 1000,
+   "aisle": "frozen"
+  }
+ ]
+}

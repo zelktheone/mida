@@ -1,0 +1,59 @@
+name: Build Mida
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  android-and-web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test
+      - run: flutter build apk --release
+      - run: flutter build web --release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mida-apk
+          path: app/build/app/outputs/flutter-apk/app-release.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mida-web
+          path: app/build/web
+
+  ios-unsigned-ipa:
+    # Builds an unsigned .ipa without owning a Mac. It installs via
+    # AltStore/SideStore (which re-sign it with a free Apple ID) or any
+    # signing service. App Store upload waits for an Apple Developer
+    # account.
+    runs-on: macos-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - run: flutter pub get
+      - run: flutter build ios --release --no-codesign
+      - name: Package unsigned IPA
+        working-directory: ${{ github.workspace }}
+        run: |
+          mkdir -p Payload
+          cp -R app/build/ios/iphoneos/Runner.app Payload/
+          zip -r mida-unsigned.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mida-ipa-unsigned
+          path: mida-unsigned.ipa

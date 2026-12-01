@@ -1,0 +1,90 @@
+import json
+
+# id, en, fr, ar, unit(g/ml/pc), packSize, aisle, prices per pack {marjane, carrefour, bim, souk} in MAD
+# Anchors: Marjane catalogue 26Nov-13Dec2026; Bringo by Carrefour (Aug 2026); prixo.ma observed (Oct 2026).
+ROWS = [
+ ("oil_table","Table oil","Huile de table","زيت المائدة","ml",1000,"dry",      {"marjane":17.0,"carrefour":19.0,"bim":17.0,"souk":19.0}),
+ ("oil_olive","Olive oil","Huile d'olive","زيت الزيتون","ml",1000,"dry",       {"marjane":60.0,"carrefour":65.0,"bim":58.0,"souk":55.0}),
+ ("flour","Wheat flour","Farine de blé","دقيق القمح","g",1000,"dry",           {"marjane":5.0,"carrefour":5.0,"bim":4.5,"souk":4.5}),
+ ("finot","Finot (durum flour)","Finot","فينو","g",1000,"dry",                 {"marjane":11.5,"carrefour":12.0,"bim":11.0,"souk":11.0}),
+ ("couscous","Couscous grain","Couscous","كسكس","g",1000,"dry",                {"marjane":13.0,"carrefour":14.0,"bim":12.0,"souk":13.0}),
+ ("rice","White rice","Riz blanc","أرز أبيض","g",1000,"dry",                    {"marjane":20.0,"carrefour":21.0,"bim":19.0,"souk":20.0}),
+ ("pasta","Short pasta","Pâtes courtes","معكرونة","g",500,"dry",                {"marjane":7.0,"carrefour":7.5,"bim":6.5,"souk":7.0}),
+ ("vermicelli","Vermicelli","Vermicelle","شعرية","g",500,"dry",                 {"marjane":10.0,"carrefour":10.0,"bim":9.0,"souk":10.0}),
+ ("lentils","Lentils","Lentilles","عدس","g",1000,"dry",                         {"marjane":23.0,"carrefour":24.0,"bim":22.0,"souk":22.0}),
+ ("chickpeas","Chickpeas","Pois chiches","حمص","g",1000,"dry",                  {"marjane":22.0,"carrefour":23.0,"bim":21.0,"souk":21.0}),
+ ("white_beans","White beans","Haricots blancs","لوبيا بيضاء","g",1000,"dry",   {"marjane":24.0,"carrefour":25.0,"bim":23.0,"souk":23.0}),
+ ("split_peas","Split peas","Pois cassés","جلبانة مكسر","g",1000,"dry",         {"marjane":18.0,"carrefour":19.0,"bim":17.0,"souk":17.0}),
+ ("oats","Oat flakes","Flocons d'avoine","شوفان","g",500,"dry",                 {"marjane":10.0,"carrefour":10.5,"bim":9.5,"souk":10.0}),
+ ("sugar","Sugar","Sucre","سكر","g",1000,"dry",                                 {"marjane":7.5,"carrefour":8.0,"bim":7.0,"souk":7.5}),
+ ("tea_green","Green tea","Thé vert","أتاي","g",200,"dry",                      {"marjane":20.0,"carrefour":21.0,"bim":19.0,"souk":19.0}),
+ ("coffee","Ground coffee","Café moulu","قهوة مطحونة","g",250,"dry",            {"marjane":32.0,"carrefour":34.0,"bim":30.0,"souk":31.0}),
+ ("tomato_conc","Tomato concentrate","Concentré de tomate","مركز الطماطم","g",140,"dry", {"marjane":7.0,"carrefour":7.5,"bim":6.5,"souk":7.0}),
+ ("tomato_passata","Tomato passata","Coulis de tomate","صلصة طماطم","g",400,"dry", {"marjane":10.0,"carrefour":10.5,"bim":9.5,"souk":10.0}),
+ ("tuna","Tuna (tin)","Thon en boîte","تونة معلبة","g",80,"dry",                {"marjane":7.0,"carrefour":7.0,"bim":6.0,"souk":7.0}),
+ ("jam","Jam","Confiture","مربى","g",430,"dry",                                 {"marjane":14.0,"carrefour":15.0,"bim":13.0,"souk":14.0}),
+ ("honey","Honey","Miel","عسل","g",250,"dry",                                   {"marjane":45.0,"carrefour":48.0,"bim":42.0,"souk":40.0}),
+ ("dates","Dates","Dattes","تمر","g",1000,"dry",                                {"marjane":35.0,"carrefour":38.0,"bim":32.0,"souk":30.0}),
+ ("almonds","Almonds","Amandes","لوز","g",1000,"dry",                            {"marjane":110.0,"carrefour":115.0,"bim":105.0,"souk":100.0}),
+ ("raisins","Raisins","Raisins secs","زبيب","g",1000,"dry",                      {"marjane":45.0,"carrefour":48.0,"bim":42.0,"souk":40.0}),
+ ("prunes","Prunes","Pruneaux","برقوق مجفف","g",1000,"dry",                      {"marjane":50.0,"carrefour":52.0,"bim":47.0,"souk":45.0}),
+ ("olives","Green olives","Olives vertes","زيتون أخضر","g",1000,"dry",          {"marjane":28.0,"carrefour":30.0,"bim":26.0,"souk":22.0}),
+ ("yeast","Dry yeast","Levure sèche","خميرة","g",100,"dry",                     {"marjane":8.0,"carrefour":8.5,"bim":7.5,"souk":8.0}),
+ ("spice_cumin","Cumin","Cumin","كمون","g",100,"dry",                           {"marjane":22.0,"carrefour":23.0,"bim":20.0,"souk":18.0}),
+ ("spice_paprika","Paprika","Paprika","تحميرة","g",100,"dry",                   {"marjane":18.0,"carrefour":19.0,"bim":16.0,"souk":15.0}),
+ ("spice_turmeric","Turmeric","Curcuma","خرقوم","g",100,"dry",                  {"marjane":18.0,"carrefour":19.0,"bim":16.0,"souk":15.0}),
+ ("spice_cinnamon","Cinnamon","Cannelle","قرفة","g",100,"dry",                  {"marjane":24.0,"carrefour":25.0,"bim":22.0,"souk":20.0}),
+ ("spice_pepper","Black pepper","Poivre noir","إبزار","g",100,"dry",            {"marjane":30.0,"carrefour":32.0,"bim":28.0,"souk":25.0}),
+ ("spice_ginger","Ground ginger","Gingembre moulu","سكينجبير","g",100,"dry",    {"marjane":22.0,"carrefour":23.0,"bim":20.0,"souk":18.0}),
+ ("spice_ras","Ras el hanout","Ras el hanout","رأس الحانوت","g",100,"dry",       {"marjane":28.0,"carrefour":30.0,"bim":26.0,"souk":22.0}),
+ ("eggs","Eggs","Œufs","بيض","pc",12,"dairy",                                   {"marjane":17.0,"carrefour":16.0,"bim":15.0,"souk":18.0}),
+ ("milk_uht","UHT milk","Lait UHT","حليب معقم","ml",1000,"dairy",               {"marjane":9.7,"carrefour":10.0,"bim":9.5,"souk":10.5}),
+ ("milk_fresh","Fresh milk","Lait frais","حليب طازج","ml",500,"dairy",          {"marjane":4.0,"carrefour":4.2,"bim":3.8,"souk":4.0}),
+ ("lben","Lben (fermented milk)","Lben","لبن","ml",1000,"dairy",                {"marjane":9.0,"carrefour":9.5,"bim":8.5,"souk":9.0}),
+ ("butter","Butter","Beurre","زبدة","g",250,"dairy",                            {"marjane":23.0,"carrefour":24.0,"bim":21.0,"souk":23.0}),
+ ("margarine","Margarine","Margarine","مارغرين","g",250,"dairy",                {"marjane":12.0,"carrefour":12.5,"bim":11.0,"souk":12.0}),
+ ("cheese_portions","Cheese portions","Fromage en portions","جبن مثلثات","pc",8,"dairy", {"marjane":12.0,"carrefour":12.5,"bim":11.0,"souk":12.0}),
+ ("cheese_edam","Edam cheese","Edam","جبن أحمر","g",1000,"dairy",               {"marjane":110.0,"carrefour":115.0,"bim":105.0,"souk":108.0}),
+ ("yogurt","Plain yogurt","Yaourt nature","ياغورت طبيعي","pc",4,"dairy",        {"marjane":8.0,"carrefour":8.5,"bim":7.5,"souk":8.0}),
+ ("chicken","Whole chicken","Poulet entier","دجاج كامل","g",1000,"meat",        {"marjane":35.0,"carrefour":36.0,"bim":33.0,"souk":30.0}),
+ ("beef","Beef (stewing)","Bœuf à mijoter","لحم بقري","g",1000,"meat",          {"marjane":95.0,"carrefour":100.0,"bim":92.0,"souk":90.0}),
+ ("beef_ground","Ground beef","Viande hachée","كفتة","g",1000,"meat",           {"marjane":100.0,"carrefour":105.0,"bim":97.0,"souk":95.0}),
+ ("lamb","Lamb","Agneau","لحم غنمي","g",1000,"meat",                            {"marjane":110.0,"carrefour":115.0,"bim":107.0,"souk":105.0}),
+ ("sardines","Sardines","Sardines","سردين","g",1000,"meat",                      {"marjane":15.0,"carrefour":16.0,"bim":14.0,"souk":12.0}),
+ ("white_fish","White fish","Poisson blanc","سمك أبيض","g",1000,"meat",         {"marjane":60.0,"carrefour":65.0,"bim":58.0,"souk":50.0}),
+ ("tomato","Tomatoes","Tomates","طماطم","g",1000,"produce",                      {"marjane":7.0,"carrefour":7.0,"bim":6.0,"souk":5.0}),
+ ("onion","Onions","Oignons","بصل","g",1000,"produce",                          {"marjane":5.0,"carrefour":5.5,"bim":4.5,"souk":4.0}),
+ ("potato","Potatoes","Pommes de terre","بطاطس","g",1000,"produce",             {"marjane":5.0,"carrefour":5.5,"bim":4.5,"souk":4.0}),
+ ("carrot","Carrots","Carottes","جزر","g",1000,"produce",                       {"marjane":6.0,"carrefour":6.5,"bim":5.5,"souk":5.0}),
+ ("zucchini","Zucchini","Courgettes","قرع أخضر","g",1000,"produce",             {"marjane":8.0,"carrefour":8.5,"bim":7.5,"souk":6.0}),
+ ("pepper","Bell peppers","Poivrons","فلفل","g",1000,"produce",                 {"marjane":12.0,"carrefour":13.0,"bim":11.0,"souk":9.0}),
+ ("green_beans","Green beans","Haricots verts","لوبيا خضراء","g",1000,"produce", {"marjane":14.0,"carrefour":15.0,"bim":13.0,"souk":11.0}),
+ ("pumpkin","Pumpkin","Potiron","قرع أحمر","g",1000,"produce",                  {"marjane":7.0,"carrefour":7.5,"bim":6.5,"souk":5.0}),
+ ("turnip","Turnips","Navets","لفت","g",1000,"produce",                         {"marjane":6.0,"carrefour":6.5,"bim":5.5,"souk":4.5}),
+ ("cabbage","Cabbage","Chou","كرنب","g",1000,"produce",                         {"marjane":5.0,"carrefour":5.5,"bim":4.5,"souk":4.0}),
+ ("eggplant","Eggplant","Aubergine","دنجال","g",1000,"produce",                 {"marjane":8.0,"carrefour":8.5,"bim":7.5,"souk":6.0}),
+ ("cucumber","Cucumber","Concombre","خيار","g",1000,"produce",                  {"marjane":7.0,"carrefour":7.5,"bim":6.5,"souk":5.0}),
+ ("lettuce","Lettuce","Laitue","خس","pc",1,"produce",                           {"marjane":3.0,"carrefour":3.5,"bim":3.0,"souk":2.0}),
+ ("lemon","Lemons","Citrons","ليمون","g",1000,"produce",                        {"marjane":8.0,"carrefour":8.5,"bim":7.5,"souk":6.0}),
+ ("garlic","Garlic","Ail","ثوم","g",1000,"produce",                             {"marjane":30.0,"carrefour":32.0,"bim":28.0,"souk":25.0}),
+ ("ginger_fresh","Fresh ginger","Gingembre frais","زنجبيل طازج","g",1000,"produce", {"marjane":25.0,"carrefour":27.0,"bim":23.0,"souk":20.0}),
+ ("parsley","Parsley (bunch)","Persil (botte)","معدنوس","pc",1,"produce",       {"marjane":1.5,"carrefour":1.5,"bim":1.2,"souk":1.0}),
+ ("coriander","Coriander (bunch)","Coriandre (botte)","قزبر","pc",1,"produce",  {"marjane":1.5,"carrefour":1.5,"bim":1.2,"souk":1.0}),
+ ("mint","Mint (bunch)","Menthe (botte)","نعناع","pc",1,"produce",              {"marjane":2.0,"carrefour":2.0,"bim":1.8,"souk":1.5}),
+ ("celery","Celery (bunch)","Céleri (botte)","كرافس","pc",1,"produce",          {"marjane":2.5,"carrefour":2.5,"bim":2.2,"souk":2.0}),
+ ("khobz","Khobz (bread)","Khobz (pain)","خبز","pc",1,"bakery",                 {"marjane":1.2,"carrefour":1.2,"bim":1.2,"souk":1.2}),
+ ("bread_sliced","Sliced bread","Pain de mie","خبز التوست","g",520,"bakery",    {"marjane":14.0,"carrefour":14.0,"bim":13.0,"souk":14.0}),
+ ("frozen_peas","Frozen peas","Petits pois surgelés","جلبانة مجمدة","g",1000,"frozen", {"marjane":18.0,"carrefour":19.0,"bim":17.0,"souk":18.0}),
+]
+
+ingredients, prices = [], {}
+for (i, en, fr, ar, unit, pack, aisle, pr) in ROWS:
+    ingredients.append({"id": i, "name": {"en": en, "fr": fr, "ar": ar}, "unit": unit,
+                        "packSize": pack, "aisle": aisle})
+    prices[i] = pr
+
+with open("/home/hatch/workspace/mida/app/assets/seed/ingredients.json", "w") as f:
+    json.dump({"ingredients": ingredients}, f, ensure_ascii=False, indent=1)
+with open("/home/hatch/workspace/mida/app/assets/seed/prices.json", "w") as f:
+    json.dump({"checkedOn": "2026-12-01", "currency": "MAD", "prices": prices}, f, ensure_ascii=False, indent=1)
+print(f"{len(ingredients)} ingredients written")

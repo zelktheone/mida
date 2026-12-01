@@ -1,0 +1,438 @@
+{
+ "checkedOn": "2026-12-01",
+ "currency": "MAD",
+ "prices": {
+  "oil_table": {
+   "marjane": 17.0,
+   "carrefour": 19.0,
+   "bim": 17.0,
+   "souk": 19.0
+  },
+  "oil_olive": {
+   "marjane": 60.0,
+   "carrefour": 65.0,
+   "bim": 58.0,
+   "souk": 55.0
+  },
+  "flour": {
+   "marjane": 5.0,
+   "carrefour": 5.0,
+   "bim": 4.5,
+   "souk": 4.5
+  },
+  "finot": {
+   "marjane": 11.5,
+   "carrefour": 12.0,
+   "bim": 11.0,
+   "souk": 11.0
+  },
+  "couscous": {
+   "marjane": 13.0,
+   "carrefour": 14.0,
+   "bim": 12.0,
+   "souk": 13.0
+  },
+  "rice": {
+   "marjane": 20.0,
+   "carrefour": 21.0,
+   "bim": 19.0,
+   "souk": 20.0
+  },
+  "pasta": {
+   "marjane": 7.0,
+   "carrefour": 7.5,
+   "bim": 6.5,
+   "souk": 7.0
+  },
+  "vermicelli": {
+   "marjane": 10.0,
+   "carrefour": 10.0,
+   "bim": 9.0,
+   "souk": 10.0
+  },
+  "lentils": {
+   "marjane": 23.0,
+   "carrefour": 24.0,
+   "bim": 22.0,
+   "souk": 22.0
+  },
+  "chickpeas": {
+   "marjane": 22.0,
+   "carrefour": 23.0,
+   "bim": 21.0,
+   "souk": 21.0
+  },
+  "white_beans": {
+   "marjane": 24.0,
+   "carrefour": 25.0,
+   "bim": 23.0,
+   "souk": 23.0
+  },
+  "split_peas": {
+   "marjane": 18.0,
+   "carrefour": 19.0,
+   "bim": 17.0,
+   "souk": 17.0
+  },
+  "oats": {
+   "marjane": 10.0,
+   "carrefour": 10.5,
+   "bim": 9.5,
+   "souk": 10.0
+  },
+  "sugar": {
+   "marjane": 7.5,
+   "carrefour": 8.0,
+   "bim": 7.0,
+   "souk": 7.5
+  },
+  "tea_green": {
+   "marjane": 20.0,
+   "carrefour": 21.0,
+   "bim": 19.0,
+   "souk": 19.0
+  },
+  "coffee": {
+   "marjane": 32.0,
+   "carrefour": 34.0,
+   "bim": 30.0,
+   "souk": 31.0
+  },
+  "tomato_conc": {
+   "marjane": 7.0,
+   "carrefour": 7.5,
+   "bim": 6.5,
+   "souk": 7.0
+  },
+  "tomato_passata": {
+   "marjane": 10.0,
+   "carrefour": 10.5,
+   "bim": 9.5,
+   "souk": 10.0
+  },
+  "tuna": {
+   "marjane": 7.0,
+   "carrefour": 7.0,
+   "bim": 6.0,
+   "souk": 7.0
+  },
+  "jam": {
+   "marjane": 14.0,
+   "carrefour": 15.0,
+   "bim": 13.0,
+   "souk": 14.0
+  },
+  "honey": {
+   "marjane": 45.0,
+   "carrefour": 48.0,
+   "bim": 42.0,
+   "souk": 40.0
+  },
+  "dates": {
+   "marjane": 35.0,
+   "carrefour": 38.0,
+   "bim": 32.0,
+   "souk": 30.0
+  },
+  "almonds": {
+   "marjane": 110.0,
+   "carrefour": 115.0,
+   "bim": 105.0,
+   "souk": 100.0
+  },
+  "raisins": {
+   "marjane": 45.0,
+   "carrefour": 48.0,
+   "bim": 42.0,
+   "souk": 40.0
+  },
+  "prunes": {
+   "marjane": 50.0,
+   "carrefour": 52.0,
+   "bim": 47.0,
+   "souk": 45.0
+  },
+  "olives": {
+   "marjane": 28.0,
+   "carrefour": 30.0,
+   "bim": 26.0,
+   "souk": 22.0
+  },
+  "yeast": {
+   "marjane": 8.0,
+   "carrefour": 8.5,
+   "bim": 7.5,
+   "souk": 8.0
+  },
+  "spice_cumin": {
+   "marjane": 22.0,
+   "carrefour": 23.0,
+   "bim": 20.0,
+   "souk": 18.0
+  },
+  "spice_paprika": {
+   "marjane": 18.0,
+   "carrefour": 19.0,
+   "bim": 16.0,
+   "souk": 15.0
+  },
+  "spice_turmeric": {
+   "marjane": 18.0,
+   "carrefour": 19.0,
+   "bim": 16.0,
+   "souk": 15.0
+  },
+  "spice_cinnamon": {
+   "marjane": 24.0,
+   "carrefour": 25.0,
+   "bim": 22.0,
+   "souk": 20.0
+  },
+  "spice_pepper": {
+   "marjane": 30.0,
+   "carrefour": 32.0,
+   "bim": 28.0,
+   "souk": 25.0
+  },
+  "spice_ginger": {
+   "marjane": 22.0,
+   "carrefour": 23.0,
+   "bim": 20.0,
+   "souk": 18.0
+  },
+  "spice_ras": {
+   "marjane": 28.0,
+   "carrefour": 30.0,
+   "bim": 26.0,
+   "souk": 22.0
+  },
+  "eggs": {
+   "marjane": 17.0,
+   "carrefour": 16.0,
+   "bim": 15.0,
+   "souk": 18.0
+  },
+  "milk_uht": {
+   "marjane": 9.7,
+   "carrefour": 10.0,
+   "bim": 9.5,
+   "souk": 10.5
+  },
+  "milk_fresh": {
+   "marjane": 4.0,
+   "carrefour": 4.2,
+   "bim": 3.8,
+   "souk": 4.0
+  },
+  "lben": {
+   "marjane": 9.0,
+   "carrefour": 9.5,
+   "bim": 8.5,
+   "souk": 9.0
+  },
+  "butter": {
+   "marjane": 23.0,
+   "carrefour": 24.0,
+   "bim": 21.0,
+   "souk": 23.0
+  },
+  "margarine": {
+   "marjane": 12.0,
+   "carrefour": 12.5,
+   "bim": 11.0,
+   "souk": 12.0
+  },
+  "cheese_portions": {
+   "marjane": 12.0,
+   "carrefour": 12.5,
+   "bim": 11.0,
+   "souk": 12.0
+  },
+  "cheese_edam": {
+   "marjane": 110.0,
+   "carrefour": 115.0,
+   "bim": 105.0,
+   "souk": 108.0
+  },
+  "yogurt": {
+   "marjane": 8.0,
+   "carrefour": 8.5,
+   "bim": 7.5,
+   "souk": 8.0
+  },
+  "chicken": {
+   "marjane": 35.0,
+   "carrefour": 36.0,
+   "bim": 33.0,
+   "souk": 30.0
+  },
+  "beef": {
+   "marjane": 95.0,
+   "carrefour": 100.0,
+   "bim": 92.0,
+   "souk": 90.0
+  },
+  "beef_ground": {
+   "marjane": 100.0,
+   "carrefour": 105.0,
+   "bim": 97.0,
+   "souk": 95.0
+  },
+  "lamb": {
+   "marjane": 110.0,
+   "carrefour": 115.0,
+   "bim": 107.0,
+   "souk": 105.0
+  },
+  "sardines": {
+   "marjane": 15.0,
+   "carrefour": 16.0,
+   "bim": 14.0,
+   "souk": 12.0
+  },
+  "white_fish": {
+   "marjane": 60.0,
+   "carrefour": 65.0,
+   "bim": 58.0,
+   "souk": 50.0
+  },
+  "tomato": {
+   "marjane": 7.0,
+   "carrefour": 7.0,
+   "bim": 6.0,
+   "souk": 5.0
+  },
+  "onion": {
+   "marjane": 5.0,
+   "carrefour": 5.5,
+   "bim": 4.5,
+   "souk": 4.0
+  },
+  "potato": {
+   "marjane": 5.0,
+   "carrefour": 5.5,
+   "bim": 4.5,
+   "souk": 4.0
+  },
+  "carrot": {
+   "marjane": 6.0,
+   "carrefour": 6.5,
+   "bim": 5.5,
+   "souk": 5.0
+  },
+  "zucchini": {
+   "marjane": 8.0,
+   "carrefour": 8.5,
+   "bim": 7.5,
+   "souk": 6.0
+  },
+  "pepper": {
+   "marjane": 12.0,
+   "carrefour": 13.0,
+   "bim": 11.0,
+   "souk": 9.0
+  },
+  "green_beans": {
+   "marjane": 14.0,
+   "carrefour": 15.0,
+   "bim": 13.0,
+   "souk": 11.0
+  },
+  "pumpkin": {
+   "marjane": 7.0,
+   "carrefour": 7.5,
+   "bim": 6.5,
+   "souk": 5.0
+  },
+  "turnip": {
+   "marjane": 6.0,
+   "carrefour": 6.5,
+   "bim": 5.5,
+   "souk": 4.5
+  },
+  "cabbage": {
+   "marjane": 5.0,
+   "carrefour": 5.5,
+   "bim": 4.5,
+   "souk": 4.0
+  },
+  "eggplant": {
+   "marjane": 8.0,
+   "carrefour": 8.5,
+   "bim": 7.5,
+   "souk": 6.0
+  },
+  "cucumber": {
+   "marjane": 7.0,
+   "carrefour": 7.5,
+   "bim": 6.5,
+   "souk": 5.0
+  },
+  "lettuce": {
+   "marjane": 3.0,
+   "carrefour": 3.5,
+   "bim": 3.0,
+   "souk": 2.0
+  },
+  "lemon": {
+   "marjane": 8.0,
+   "carrefour": 8.5,
+   "bim": 7.5,
+   "souk": 6.0
+  },
+  "garlic": {
+   "marjane": 30.0,
+   "carrefour": 32.0,
+   "bim": 28.0,
+   "souk": 25.0
+  },
+  "ginger_fresh": {
+   "marjane": 25.0,
+   "carrefour": 27.0,
+   "bim": 23.0,
+   "souk": 20.0
+  },
+  "parsley": {
+   "marjane": 1.5,
+   "carrefour": 1.5,
+   "bim": 1.2,
+   "souk": 1.0
+  },
+  "coriander": {
+   "marjane": 1.5,
+   "carrefour": 1.5,
+   "bim": 1.2,
+   "souk": 1.0
+  },
+  "mint": {
+   "marjane": 2.0,
+   "carrefour": 2.0,
+   "bim": 1.8,
+   "souk": 1.5
+  },
+  "celery": {
+   "marjane": 2.5,
+   "carrefour": 2.5,
+   "bim": 2.2,
+   "souk": 2.0
+  },
+  "khobz": {
+   "marjane": 1.2,
+   "carrefour": 1.2,
+   "bim": 1.2,
+   "souk": 1.2
+  },
+  "bread_sliced": {
+   "marjane": 14.0,
+   "carrefour": 14.0,
+   "bim": 13.0,
+   "souk": 14.0
+  },
+  "frozen_peas": {
+   "marjane": 18.0,
+   "carrefour": 19.0,
+   "bim": 17.0,
+   "souk": 18.0
+  }
+ }
+}

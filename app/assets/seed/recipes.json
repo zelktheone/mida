@@ -1,0 +1,2199 @@
+{
+ "recipes": [
+  {
+   "id": "msemen_tea",
+   "name": {
+    "en": "Msemen & mint tea",
+    "fr": "Msemen et thé à la menthe",
+    "ar": "مسمن وأتاي بالنعناع"
+   },
+   "slot": "B",
+   "servings": 2,
+   "minutes": 35,
+   "tags": [
+    "gluten"
+   ],
+   "items": [
+    {
+     "id": "flour",
+     "qty": 200
+    },
+    {
+     "id": "finot",
+     "qty": 100
+    },
+    {
+     "id": "oil_table",
+     "qty": 30
+    },
+    {
+     "id": "margarine",
+     "qty": 40
+    },
+    {
+     "id": "sugar",
+     "qty": 15
+    },
+    {
+     "id": "tea_green",
+     "qty": 8
+    },
+    {
+     "id": "mint",
+     "qty": 1
+    }
+   ],
+   "steps": {
+    "en": [
+     "Mix flours, salt and warm water into a soft dough; rest 20 min.",
+     "Stretch oiled balls paper-thin, fold with margarine into squares.",
+     "Fry on a hot pan until golden both sides. Serve with sweet mint tea."
+    ],
+    "fr": [
+     "Mélangez les farines, le sel et l'eau tiède en pâte souple; reposez 20 min.",
+     "Étalez les boules huilées très fines, pliez en carrés avec la margarine.",
+     "Cuisez à la poêle chaude des deux côtés. Servez avec un thé à la menthe sucré."
+    ],
+    "ar": [
+     "اخلط الدقيق والملح والماء الدافئ حتى تحصل على عجينة لينة واتركها ترتاح.",
+     "ابسط الكرات بالزيت رقيقة واطوها مربعات وقدمها مع أتاي بالنعناع."
+    ]
+   }
+  },
+  {
+   "id": "baghrir",
+   "name": {
+    "en": "Baghrir, honey & butter",
+    "fr": "Baghrir, miel et beurre",
+    "ar": "بغرير بالعسل والزبدة"
+   },
+   "slot": "B",
+   "servings": 2,
+   "minutes": 30,
+   "tags": [
+    "gluten",
+    "dairy",
+    "sweet"
+   ],
+   "items": [
+    {
+     "id": "finot",
+     "qty": 200
+    },
+    {
+     "id": "flour",
+     "qty": 50
+    },
+    {
+     "id": "yeast",
+     "qty": 5
+    },
+    {
+     "id": "honey",
+     "qty": 40
+    },
+    {
+     "id": "butter",
+     "qty": 30
+    },
+    {
+     "id": "sugar",
+     "qty": 10
+    }
+   ],
+   "steps": {
+    "en": [
+     "Blend finot, flour, yeast, sugar and warm water; rest 30 min until bubbly.",
+     "Ladle into a cold pan, cook on one side only until holes cover the surface.",
+     "Serve warm with melted butter and honey."
+    ],
+    "fr": [
+     "Mixez finot, farine, levure, sucre et eau tiède; reposez 30 min.",
+     "Versez une louche dans une poêle froide, cuisez d'un seul côté jusqu'aux trous.",
+     "Servez chaud avec beurre fondu et miel."
+    ],
+    "ar": [
+     "اخلط الفينو والدقيق والخميرة والسكر والماء الدافئ واتركه يختمر.",
+     "اسكب مغرفة في مقلاة باردة واطبخ من جهة واحدة وقدمه بالزبدة والعسل."
+    ]
+   }
+  },
+  {
+   "id": "omelette_tomato",
+   "name": {
+    "en": "Tomato omelette with cumin",
+    "fr": "Omelette à la tomate et cumin",
+    "ar": "أومليت بالطماطم والكمون"
+   },
+   "slot": "B",
+   "servings": 2,
+   "minutes": 15,
+   "tags": [
+    "egg",
+    "veg"
+   ],
+   "items": [
+    {
+     "id": "eggs",
+     "qty": 4
+    },
+    {
+     "id": "tomato",
+     "qty": 200
+    },
+    {
+     "id": "onion",
+     "qty": 80
+    },
+    {
+     "id": "spice_cumin",
+     "qty": 2
+    },
+    {
+     "id": "oil_table",
+     "qty": 15
+    }
+   ],
+   "steps": {
+    "en": [
+     "Soften onion and tomato in oil with cumin and salt, 6 min.",
+     "Beat the eggs, pour over, cover and cook on low until just set.",
+     "Serve with khobz and tea."
+    ],
+    "fr": [
+     "Faites revenir oignon et tomate dans l'huile avec cumin et sel, 6 min.",
+     "Battez les œufs, versez, couvrez et cuisez à feu doux.",
+     "Servez avec du khobz et du thé."
+    ],
+    "ar": [
+     "قلي البصل والطماطم في الزيت مع الكمون والملح.",
+     "اخفق البيض واسكبه وغط المقلاة حتى ينضج على نار هادئة وقدمه مع الخبز."
+    ]
+   }
+  },
+  {
+   "id": "bread_cheese_olives",
+   "name": {
+    "en": "Bread, cheese & olives",
+    "fr": "Pain, fromage et olives",
+    "ar": "خبز وجبن وزيتون"
+   },
+   "slot": "B",
+   "servings": 2,
+   "minutes": 5,
+   "tags": [
+    "gluten",
+    "dairy"
+   ],
+   "items": [
+    {
+     "id": "khobz",
+     "qty": 2
+    },
+    {
+     "id": "cheese_portions",
+     "qty": 4
+    },
+    {
+     "id": "olives",
+     "qty": 60
+    },
+    {
+     "id": "tea_green",
+     "qty": 8
+    },
+    {
+     "id": "mint",
+     "qty": 1
+    },
+    {
+     "id": "sugar",
+     "qty": 15
+    }
+   ],
+   "steps": {
+    "en": [
+     "Brew sweet mint tea.",
+     "Lay out khobz, cheese portions and olives with a drizzle of olive oil.",
+     "No cooking. Eat."
+    ],
+    "fr": [
+     "Préparez un thé à la menthe sucré.",
+     "Disposez khobz, fromage et olives avec un filet d'huile d'olive.",
+     "Aucune cuisson. À table."
+    ],
+    "ar": [
+     "حضر أتاي بالنعناع.",
+     "قدم الخبز والجبن والزيتون مع قليل من زيت الزيتون."
+    ]
+   }
+  },
+  {
+   "id": "oat_porridge",
+   "name": {
+    "en": "Oat porridge, dates & cinnamon",
+    "fr": "Porridge d'avoine, dattes et cannelle",
+    "ar": "عصيدة الشوفان بالتمر والقرفة"
+   },
+   "slot": "B",
+   "servings": 2,
+   "minutes": 10,
+   "tags": [
+    "dairy",
+    "sweet"
+   ],
+   "items": [
+    {
+     "id": "oats",
+     "qty": 100
+    },
+    {
+     "id": "milk_fresh",
+     "qty": 400
+    },
+    {
+     "id": "dates",
+     "qty": 40
+    },
+    {
+     "id": "spice_cinnamon",
+     "qty": 2
+    },
+    {
+     "id": "sugar",
+     "qty": 10
+    }
+   ],
+   "steps": {
+    "en": [
+     "Simmer oats in milk 5 min, stirring.",
+     "Stir in chopped dates, cinnamon and sugar.",
+     "Rest 2 min and serve warm."
+    ],
+    "fr": [
+     "Faites mijoter l'avoine dans le lait 5 min en remuant.",
+     "Ajoutez dattes hachées, cannelle et sucre.",
+     "Reposez 2 min et servez chaud."
+    ],
+    "ar": [
+     "اطبخ الشوفان في الحليب 5 دقائق مع التحريك.",
+     "أضف التمر المقطع والقرفة والسكر وقدمه ساخنا."
+    ]
+   }
+  },
+  {
+   "id": "bissara",
+   "name": {
+    "en": "Bissara (split pea soup)",
+    "fr": "Bissara (soupe de pois cassés)",
+    "ar": "بيصارة"
+   },
+   "slot": "B",
+   "servings": 2,
+   "minutes": 40,
+   "tags": [
+    "legume",
+    "veg"
+   ],
+   "items": [
+    {
+     "id": "split_peas",
+     "qty": 200
+    },
+    {
+     "id": "garlic",
+     "qty": 10
+    },
+    {
+     "id": "spice_cumin",
+     "qty": 3
+    },
+    {
+     "id": "oil_olive",
+     "qty": 25
+    },
+    {
+     "id": "khobz",
+     "qty": 2
+    }
+   ],
+   "steps": {
+    "en": [
+     "Simmer split peas and garlic in salted water 30 min until they fall apart.",
+     "Blend smooth; season with cumin.",
+     "Serve with a generous pour of olive oil and khobz. Also a classic light dinner."
+    ],
+    "fr": [
+     "Faites mijoter pois cassés et ail dans l'eau salée 30 min.",
+     "Mixez jusqu'à onctuosité; assaisonnez de cumin.",
+     "Servez avec un bon filet d'huile d'olive et du khobz."
+    ],
+    "ar": [
+     "اسلق الجلبانة والثوم في ماء مملح 30 دقيقة.",
+     "اطحنها ناعمة وأضف الكمون وقدمها بزيت الزيتون والخبز."
+    ]
+   }
+  },
+  {
+   "id": "eggs_peppers",
+   "name": {
+    "en": "Scrambled eggs with peppers",
+    "fr": "Œufs brouillés aux poivrons",
+    "ar": "بيض مقلي بالفلفل"
+   },
+   "slot": "B",
+   "servings": 2,
+   "minutes": 15,
+   "tags": [
+    "egg",
+    "veg"
+   ],
+   "items": [
+    {
+     "id": "eggs",
+     "qty": 4
+    },
+    {
+     "id": "pepper",
+     "qty": 150
+    },
+    {
+     "id": "tomato",
+     "qty": 120
+    },
+    {
+     "id": "oil_table",
+     "qty": 15
+    },
+    {
+     "id": "spice_paprika",
+     "qty": 2
+    }
+   ],
+   "steps": {
+    "en": [
+     "Fry peppers and tomato in oil until soft, 7 min.",
+     "Add beaten eggs and paprika; stir gently until creamy.",
+     "Serve at once with khobz."
+    ],
+    "fr": [
+     "Faites revenir poivrons et tomate dans l'huile, 7 min.",
+     "Ajoutez les œufs battus et le paprika; remuez doucement.",
+     "Servez aussitôt avec du khobz."
+    ],
+    "ar": [
+     "قلي الفلفل والطماطم في الزيت حتى يلينا.",
+     "أضف البيض المخفوق والتحميرة وحرك بلطف وقدمه مع الخبز."
+    ]
+   }
+  },
+  {
+   "id": "yogurt_jam",
+   "name": {
+    "en": "Yogurt, bread & jam",
+    "fr": "Yaourt, pain et confiture",
+    "ar": "ياغورت وخبز ومربى"
+   },
+   "slot": "B",
+   "servings": 2,
+   "minutes": 5,
+   "tags": [
+    "dairy",
+    "gluten",
+    "sweet"
+   ],
+   "items": [
+    {
+     "id": "yogurt",
+     "qty": 2
+    },
+    {
+     "id": "khobz",
+     "qty": 2
+    },
+    {
+     "id": "jam",
+     "qty": 60
+    },
+    {
+     "id": "tea_green",
+     "qty": 8
+    },
+    {
+     "id": "sugar",
+     "qty": 15
+    },
+    {
+     "id": "mint",
+     "qty": 1
+    }
+   ],
+   "steps": {
+    "en": [
+     "Brew mint tea.",
+     "Serve yogurt with jam, khobz on the side.",
+     "No cooking."
+    ],
+    "fr": [
+     "Préparez le thé à la menthe.",
+     "Servez le yaourt avec la confiture, khobz à côté.",
+     "Aucune cuisson."
+    ],
+    "ar": [
+     "حضر أتاي بالنعناع.",
+     "قدم الياغورت مع المربى والخبز."
+    ]
+   }
+  },
+  {
+   "id": "couscous_friday",
+   "name": {
+    "en": "Friday couscous, beef & vegetables",
+    "fr": "Couscous du vendredi, bœuf et légumes",
+    "ar": "كسكس الجمعة باللحم والخضرة"
+   },
+   "slot": "L",
+   "servings": 4,
+   "minutes": 90,
+   "tags": [
+    "meat",
+    "gluten"
+   ],
+   "items": [
+    {
+     "id": "couscous",
+     "qty": 600
+    },
+    {
+     "id": "beef",
+     "qty": 500
+    },
+    {
+     "id": "chickpeas",
+     "qty": 120
+    },
+    {
+     "id": "carrot",
+     "qty": 300
+    },
+    {
+     "id": "zucchini",
+     "qty": 300
+    },
+    {
+     "id": "pumpkin",
+     "qty": 300
+    },
+    {
+     "id": "turnip",
+     "qty": 200
+    },
+    {
+     "id": "cabbage",
+     "qty": 250
+    },
+    {
+     "id": "onion",
+     "qty": 250
+    },
+    {
+     "id": "tomato",
+     "qty": 200
+    },
+    {
+     "id": "oil_table",
+     "qty": 40
+    },
+    {
+     "id": "spice_turmeric",
+     "qty": 3
+    },
+    {
+     "id": "spice_ginger",
+     "qty": 3
+    }
+   ],
+   "steps": {
+    "en": [
+     "Brown the beef with onion, spices and oil; cover with water and simmer 45 min with the chickpeas.",
+     "Steam the couscous grain three times over the pot, working in salted water and oil between steams.",
+     "Add the vegetables for the last 25 min. Mound the grain, arrange meat and vegetables on top, ladle over the broth."
+    ],
+    "fr": [
+     "Faites revenir le bœuf avec oignon, épices et huile; couvrez d'eau, mijotez 45 min avec les pois chiches.",
+     "Cuisez le couscous à la vapeur trois fois au-dessus du bouillon, en l'aérant avec eau salée et huile.",
+     "Ajoutez les légumes les 25 dernières minutes. Dressez la semoule en dôme, viande et légumes dessus, arrosez de bouillon."
+    ],
+    "ar": [
+     "قلي اللحم مع البصل والتوابل والزيت، غطه بالماء واتركه 45 دقيقة مع الحمص.",
+     "فور الكسكس ثلاث مرات فوق القدر مع الماء المملح والزيت وأضف الخضرة في آخر 25 دقيقة وقدمه بالمرق."
+    ]
+   },
+   "friday": true
+  },
+  {
+   "id": "tagine_chicken_lemon",
+   "name": {
+    "en": "Chicken tagine, lemon & olives",
+    "fr": "Tajine de poulet au citron et olives",
+    "ar": "طاجين الدجاج بالليمون والزيتون"
+   },
+   "slot": "L",
+   "servings": 4,
+   "minutes": 60,
+   "tags": [
+    "chicken"
+   ],
+   "items": [
+    {
+     "id": "chicken",
+     "qty": 1000
+    },
+    {
+     "id": "onion",
+     "qty": 300
+    },
+    {
+     "id": "olives",
+     "qty": 120
+    },
+    {
+     "id": "lemon",
+     "qty": 150
+    },
+    {
+     "id": "ginger_fresh",
+     "qty": 20
+    },
+    {
+     "id": "spice_turmeric",
+     "qty": 3
+    },
+    {
+     "id": "oil_table",
+     "qty": 35
+    },
+    {
+     "id": "parsley",
+     "qty": 1
+    },
+    {
+     "id": "garlic",
+     "qty": 12
+    }
+   ],
+   "steps": {
+    "en": [
+     "Marinate the chicken with grated onion, garlic, ginger, turmeric, oil and salt.",
+     "Cook covered on low 40 min, turning once, adding a little water.",
+     "Add olives and lemon wedges; reduce the sauce 10 min. Serve with khobz."
+    ],
+    "fr": [
+     "Marine le poulet avec oignon râpé, ail, gingembre, curcuma, huile et sel.",
+     "Cuisez à couvert à feu doux 40 min en retournant une fois.",
+     "Ajoutez olives et quartiers de citron; réduisez la sauce 10 min. Servez avec du khobz."
+    ],
+    "ar": [
+     "تبل الدجاج بالبصل والثوم والزنجبيل والخرقوم والزيت والملح.",
+     "اطبخه مغطى على نار هادئة 40 دقيقة وأضف الزيتون والليمون وقلص المرق وقدمه مع الخبز."
+    ]
+   }
+  },
+  {
+   "id": "tagine_kefta_eggs",
+   "name": {
+    "en": "Kefta tagine with eggs",
+    "fr": "Tajine kefta aux œufs",
+    "ar": "طاجين الكفتة بالبيض"
+   },
+   "slot": "L",
+   "servings": 4,
+   "minutes": 40,
+   "tags": [
+    "meat",
+    "egg"
+   ],
+   "items": [
+    {
+     "id": "beef_ground",
+     "qty": 500
+    },
+    {
+     "id": "tomato",
+     "qty": 600
+    },
+    {
+     "id": "eggs",
+     "qty": 4
+    },
+    {
+     "id": "onion",
+     "qty": 150
+    },
+    {
+     "id": "spice_cumin",
+     "qty": 3
+    },
+    {
+     "id": "spice_paprika",
+     "qty": 3
+    },
+    {
+     "id": "oil_table",
+     "qty": 25
+    },
+    {
+     "id": "parsley",
+     "qty": 1
+    }
+   ],
+   "steps": {
+    "en": [
+     "Simmer chopped tomato, onion and spices in oil into a thick sauce, 15 min.",
+     "Roll the kefta into small balls with salt and cumin; poach in the sauce 12 min.",
+     "Crack the eggs over the top, cover until just set. Serve from the tagine."
+    ],
+    "fr": [
+     "Mijotez tomate, oignon et épices dans l'huile en sauce épaisse, 15 min.",
+     "Formez de petites boulettes de kefta salée au cumin; pochez-les dans la sauce 12 min.",
+     "Cassez les œufs dessus, couvrez jusqu'à prise. Servez dans le tajine."
+    ],
+    "ar": [
+     "اطبخ الطماطم والبصل والتوابل في الزيت حتى تتكاثف الصلصة.",
+     "شكل الكفتة كرات صغيرة واسلقها في الصلصة ثم اكسر البيض فوقها وغطها حتى ينضج."
+    ]
+   }
+  },
+  {
+   "id": "tagine_beef_prunes",
+   "name": {
+    "en": "Beef tagine with prunes & almonds",
+    "fr": "Tajine de bœuf aux pruneaux et amandes",
+    "ar": "طاجين اللحم بالبرقوق واللوز"
+   },
+   "slot": "L",
+   "servings": 4,
+   "minutes": 75,
+   "tags": [
+    "meat",
+    "sweet"
+   ],
+   "items": [
+    {
+     "id": "beef",
+     "qty": 700
+    },
+    {
+     "id": "prunes",
+     "qty": 150
+    },
+    {
+     "id": "almonds",
+     "qty": 60
+    },
+    {
+     "id": "onion",
+     "qty": 300
+    },
+    {
+     "id": "spice_cinnamon",
+     "qty": 4
+    },
+    {
+     "id": "spice_ginger",
+     "qty": 3
+    },
+    {
+     "id": "oil_table",
+     "qty": 35
+    },
+    {
+     "id": "sugar",
+     "qty": 25
+    },
+    {
+     "id": "eggs",
+     "qty": 2
+    }
+   ],
+   "steps": {
+    "en": [
+     "Braise the beef with onion and spices on low about 1 h until tender.",
+     "Poach the prunes in a ladle of the sauce with sugar and cinnamon until glossy.",
+     "Fry the almonds. Serve the beef crowned with prunes, almonds and halved boiled eggs."
+    ],
+    "fr": [
+     "Braisez le bœuf avec oignon et épices à feu doux environ 1 h.",
+     "Pochez les pruneaux dans une louche de sauce avec sucre et cannelle.",
+     "Faites dorer les amandes. Servez le bœuf couronné de pruneaux, d'amandes et d'œufs durs."
+    ],
+    "ar": [
+     "اطبخ اللحم مع البصل والتوابل على نار هادئة حتى يلين.",
+     "اسلق البرقوق في قليل من المرق مع السكر والقرفة وقدم اللحم مزينا به وباللوز والبيض المسلوق."
+    ]
+   }
+  },
+  {
+   "id": "lentils_tomato",
+   "name": {
+    "en": "Lentils with tomato (aadis)",
+    "fr": "Lentilles à la tomate",
+    "ar": "عدس بالطماطم"
+   },
+   "slot": "L",
+   "servings": 4,
+   "minutes": 40,
+   "tags": [
+    "legume",
+    "veg"
+   ],
+   "items": [
+    {
+     "id": "lentils",
+     "qty": 400
+    },
+    {
+     "id": "tomato",
+     "qty": 400
+    },
+    {
+     "id": "garlic",
+     "qty": 12
+    },
+    {
+     "id": "spice_cumin",
+     "qty": 3
+    },
+    {
+     "id": "oil_olive",
+     "qty": 30
+    },
+    {
+     "id": "parsley",
+     "qty": 1
+    },
+    {
+     "id": "onion",
+     "qty": 120
+    }
+   ],
+   "steps": {
+    "en": [
+     "Simmer lentils in water 20 min; drain half the water.",
+     "Add tomato, onion, garlic, cumin and olive oil; simmer 15 min more.",
+     "Rest 5 min. Serve with khobz and a green salad."
+    ],
+    "fr": [
+     "Mijotez les lentilles dans l'eau 20 min; égouttez la moitié de l'eau.",
+     "Ajoutez tomate, oignon, ail, cumin et huile d'olive; mijotez encore 15 min.",
+     "Reposez 5 min. Servez avec khobz et une salade verte."
+    ],
+    "ar": [
+     "اسلق العدس 20 دقيقة ثم أضف الطماطم والبصل والثوم والكمون وزيت الزيتون.",
+     "اتركه 15 دقيقة أخرى وقدمه مع الخبز."
+    ]
+   }
+  },
+  {
+   "id": "loubia",
+   "name": {
+    "en": "Loubia (white beans in tomato sauce)",
+    "fr": "Loubia (haricots blancs à la tomate)",
+    "ar": "لوبيا بالطماطم"
+   },
+   "slot": "L",
+   "servings": 4,
+   "minutes": 50,
+   "tags": [
+    "legume",
+    "veg"
+   ],
+   "items": [
+    {
+     "id": "white_beans",
+     "qty": 400
+    },
+    {
+     "id": "tomato",
+     "qty": 400
+    },
+    {
+     "id": "garlic",
+     "qty": 12
+    },
+    {
+     "id": "spice_paprika",
+     "qty": 3
+    },
+    {
+     "id": "spice_cumin",
+     "qty": 2
+    },
+    {
+     "id": "oil_table",
+     "qty": 30
+    },
+    {
+     "id": "parsley",
+     "qty": 1
+    }
+   ],
+   "steps": {
+    "en": [
+     "Soak the beans overnight; boil in fresh water 30 min.",
+     "Add tomato, garlic, spices and oil; simmer 20 min until the sauce thickens.",
+     "Serve with khobz; better still the next day."
+    ],
+    "fr": [
+     "Trempez les haricots une nuit; faites bouillir dans une eau fraîche 30 min.",
+     "Ajoutez tomate, ail, épices et huile; mijotez 20 min.",
+     "Servez avec du khobz; encore meilleur le lendemain."
+    ],
+    "ar": [
+     "انقع اللوبيا ليلة كاملة ثم اسلقها 30 دقيقة.",
+     "أضف الطماطم والثوم والتوابل والزيت واتركها 20 دقيقة وقدمها مع الخبز."
+    ]
+   }
+  },
+  {
+   "id": "rfissa",
+   "name": {
+    "en": "Rfissa (chicken, lentils, msemen)",
+    "fr": "Rfissa (poulet, lentilles, msemen)",
+    "ar": "رفيسة بالدجاج والعدس"
+   },
+   "slot": "L",
+   "servings": 4,
+   "minutes": 80,
+   "tags": [
+    "chicken",
+    "gluten",
+    "legume"
+   ],
+   "items": [
+    {
+     "id": "chicken",
+     "qty": 900
+    },
+    {
+     "id": "lentils",
+     "qty": 250
+    },
+    {
+     "id": "flour",
+     "qty": 300
+    },
+    {
+     "id": "finot",
+     "qty": 150
+    },
+    {
+     "id": "onion",
+     "qty": 400
+    },
+    {
+     "id": "oil_table",
+     "qty": 50
+    },
+    {
+     "id": "spice_ras",
+     "qty": 4
+    },
+    {
+     "id": "spice_turmeric",
+     "qty": 3
+    },
+    {
+     "id": "margarine",
+     "qty": 40
+    }
+   ],
+   "steps": {
+    "en": [
+     "Make msemen dough, cook the sheets and tear them into pieces in a wide dish.",
+     "Braise the chicken with onion, lentils and spices in plenty of broth, about 50 min.",
+     "Pour chicken and broth over the msemen so it drinks the sauce. Serve communally."
+    ],
+    "fr": [
+     "Préparez des msemen, cuisez-les et déchirez-les dans un grand plat.",
+     "Braisez le poulet avec oignon, lentilles et épices dans beaucoup de bouillon, environ 50 min.",
+     "Versez poulet et bouillon sur les msemen pour qu'ils absorbent la sauce."
+    ],
+    "ar": [
+     "حضر المسمن وقطعه في صحن واسع.",
+     "اطبخ الدجاج مع البصل والعدس والتوابل في مرق وفير 50 دقيقة واسكبه فوق المسمن."
+    ]
+   }
+  },
+  {
+   "id": "sardines_chermoula",
+   "name": {
+    "en": "Sardines with chermoula",
+    "fr": "Sardines à la chermoula",
+    "ar": "سردين بالشرمولة"
+   },
+   "slot": "L",
+   "servings": 4,
+   "minutes": 35,
+   "tags": [
+    "fish"
+   ],
+   "items": [
+    {
+     "id": "sardines",
+     "qty": 1000
+    },
+    {
+     "id": "parsley",
+     "qty": 1
+    },
+    {
+     "id": "coriander",
+     "qty": 1
+    },
+    {
+     "id": "garlic",
+     "qty": 12
+    },
+    {
+     "id": "spice_cumin",
+     "qty": 3
+    },
+    {
+     "id": "spice_paprika",
+     "qty": 3
+    },
+    {
+     "id": "lemon",
+     "qty": 100
+    },
+    {
+     "id": "flour",
+     "qty": 60
+    },
+    {
+     "id": "oil_table",
+     "qty": 60
+    }
+   ],
+   "steps": {
+    "en": [
+     "Blend herbs, garlic, spices, lemon juice and a little oil into chermoula.",
+     "Marinate the sardines 20 min; dust lightly with flour.",
+     "Pan-fry 3 min a side. Serve with salad and khobz."
+    ],
+    "fr": [
+     "Mixez herbes, ail, épices, jus de citron et un peu d'huile en chermoula.",
+     "Marine les sardines 20 min; farinez légèrement.",
+     "Poêlez 3 min par face. Servez avec salade et khobz."
+    ],
+    "ar": [
+     "اخلط الأعشاب والثوم والتوابل وعصير الليمون والزيت شرمولة.",
+     "تبل السردين 20 دقيقة ورشه بالدقيق واقله 3 دقائق لكل جهة وقدمه مع السلطة."
+    ]
+   }
+  },
+  {
+   "id": "pasta_tuna",
+   "name": {
+    "en": "Pasta with tuna & tomato",
+    "fr": "Pâtes au thon et à la tomate",
+    "ar": "معكرونة بالتونة والطماطم"
+   },
+   "slot": "L",
+   "servings": 4,
+   "minutes": 25,
+   "tags": [
+    "fish",
+    "gluten"
+   ],
+   "items": [
+    {
+     "id": "pasta",
+     "qty": 400
+    },
+    {
+     "id": "tuna",
+     "qty": 160
+    },
+    {
+     "id": "tomato_passata",
+     "qty": 400
+    },
+    {
+     "id": "garlic",
+     "qty": 10
+    },
+    {
+     "id": "olives",
+     "qty": 60
+    },
+    {
+     "id": "oil_olive",
+     "qty": 25
+    },
+    {
+     "id": "spice_paprika",
+     "qty": 2
+    }
+   ],
+   "steps": {
+    "en": [
+     "Boil the pasta in salted water; keep a cup of the water.",
+     "Warm passata with garlic, paprika and olive oil 8 min.",
+     "Toss pasta, tuna and olives through the sauce with a splash of pasta water."
+    ],
+    "fr": [
+     "Faites bouillir les pâtes à l'eau salée; gardez une tasse d'eau de cuisson.",
+     "Chauffez le coulis avec ail, paprika et huile d'olive 8 min.",
+     "Mélangez pâtes, thon et olives dans la sauce avec un peu d'eau de cuisson."
+    ],
+    "ar": [
+     "اسلق المعكرونة في ماء مملح واحتفظ بكأس من ماء السلق.",
+     "سخن صلصة الطماطم مع الثوم والتحميرة وزيت الزيتون واخلط المعكرونة والتونة والزيتون فيها."
+    ]
+   }
+  },
+  {
+   "id": "tagine_vegetable",
+   "name": {
+    "en": "Vegetable tagine with chickpeas",
+    "fr": "Tajine de légumes aux pois chiches",
+    "ar": "طاجين الخضرة بالحمص"
+   },
+   "slot": "L",
+   "servings": 4,
+   "minutes": 50,
+   "tags": [
+    "legume",
+    "veg"
+   ],
+   "items": [
+    {
+     "id": "potato",
+     "qty": 400
+    },
+    {
+     "id": "carrot",
+     "qty": 300
+    },
+    {
+     "id": "zucchini",
+     "qty": 300
+    },
+    {
+     "id": "chickpeas",
+     "qty": 200
+    },
+    {
+     "id": "tomato",
+     "qty": 300
+    },
+    {
+     "id": "onion",
+     "qty": 200
+    },
+    {
+     "id": "oil_table",
+     "qty": 30
+    },
+    {
+     "id": "spice_ras",
+     "qty": 3
+    },
+    {
+     "id": "parsley",
+     "qty": 1
+    }
+   ],
+   "steps": {
+    "en": [
+     "Layer onion, then the vegetables in the tagine with chickpeas, spices, oil and a glass of water.",
+     "Cook covered on low 40 min without stirring.",
+     "Rest 5 min and serve with khobz."
+    ],
+    "fr": [
+     "Disposez oignon puis légumes en couches avec pois chiches, épices, huile et un verre d'eau.",
+     "Cuisez à couvert à feu doux 40 min sans remuer.",
+     "Reposez 5 min et servez avec du khobz."
+    ],
+    "ar": [
+     "رتب البصل ثم الخضرة طبقات مع الحمص والتوابل والزيت وكأس ماء.",
+     "اطبخ مغطى على نار هادئة 40 دقيقة دون تحريك وقدمه مع الخبز."
+    ]
+   }
+  },
+  {
+   "id": "tagine_beef_greenbeans",
+   "name": {
+    "en": "Beef & green bean tagine",
+    "fr": "Tajine de bœuf aux haricots verts",
+    "ar": "طاجين اللحم باللوبيا الخضراء"
+   },
+   "slot": "L",
+   "servings": 4,
+   "minutes": 60,
+   "tags": [
+    "meat"
+   ],
+   "items": [
+    {
+     "id": "beef",
+     "qty": 600
+    },
+    {
+     "id": "green_beans",
+     "qty": 500
+    },
+    {
+     "id": "tomato",
+     "qty": 300
+    },
+    {
+     "id": "onion",
+     "qty": 200
+    },
+    {
+     "id": "garlic",
+     "qty": 10
+    },
+    {
+     "id": "oil_table",
+     "qty": 30
+    },
+    {
+     "id": "spice_paprika",
+     "qty": 2
+    }
+   ],
+   "steps": {
+    "en": [
+     "Braise beef with onion and garlic 35 min in a little water.",
+     "Add green beans and tomato; cook 20 min more until tender.",
+     "Reduce the sauce and serve with khobz."
+    ],
+    "fr": [
+     "Braisez le bœuf avec oignon et ail 35 min dans un peu d'eau.",
+     "Ajoutez haricots verts et tomate; cuisez encore 20 min.",
+     "Réduisez la sauce et servez avec du khobz."
+    ],
+    "ar": [
+     "اطبخ اللحم مع البصل والثوم 35 دقيقة في قليل من الماء.",
+     "أضف اللوبيا الخضراء والطماطم واطبخ 20 دقيقة وقدمه مع الخبز."
+    ]
+   }
+  },
+  {
+   "id": "zaalouk_eggs",
+   "name": {
+    "en": "Zaalouk with fried eggs",
+    "fr": "Zaalouk et œufs frits",
+    "ar": "زعلوك بالبيض المقلي"
+   },
+   "slot": "L",
+   "servings": 4,
+   "minutes": 35,
+   "tags": [
+    "egg",
+    "veg"
+   ],
+   "items": [
+    {
+     "id": "eggplant",
+     "qty": 700
+    },
+    {
+     "id": "tomato",
+     "qty": 500
+    },
+    {
+     "id": "garlic",
+     "qty": 12
+    },
+    {
+     "id": "eggs",
+     "qty": 4
+    },
+    {
+     "id": "oil_olive",
+     "qty": 40
+    },
+    {
+     "id": "spice_cumin",
+     "qty": 3
+    },
+    {
+     "id": "spice_paprika",
+     "qty": 3
+    },
+    {
+     "id": "parsley",
+     "qty": 1
+    }
+   ],
+   "steps": {
+    "en": [
+     "Char or boil the eggplant; scoop the flesh.",
+     "Mash into simmering tomato, garlic, spices and olive oil; cook down 15 min.",
+     "Fry the eggs and lay over the zaalouk. Serve with khobz."
+    ],
+    "fr": [
+     "Grillez ou bouillez l'aubergine; récupérez la chair.",
+     "Écrasez-la dans la tomate mijotée avec ail, épices et huile d'olive, 15 min.",
+     "Faites frire les œufs et déposez-les sur le zaalouk. Servez avec du khobz."
+    ],
+    "ar": [
+     "اشو الدنجال أو اسلقه وخذ لبه.",
+     "اهرسه في الطماطم المطهوة مع الثوم والتوابل وزيت الزيتون واقلي البيض فوقه وقدمه مع الخبز."
+    ]
+   }
+  },
+  {
+   "id": "rice_chicken",
+   "name": {
+    "en": "Rice with chicken & peppers",
+    "fr": "Riz au poulet et poivrons",
+    "ar": "أرز بالدجاج والفلفل"
+   },
+   "slot": "L",
+   "servings": 4,
+   "minutes": 45,
+   "tags": [
+    "chicken"
+   ],
+   "items": [
+    {
+     "id": "rice",
+     "qty": 400
+    },
+    {
+     "id": "chicken",
+     "qty": 700
+    },
+    {
+     "id": "pepper",
+     "qty": 300
+    },
+    {
+     "id": "onion",
+     "qty": 200
+    },
+    {
+     "id": "spice_turmeric",
+     "qty": 3
+    },
+    {
+     "id": "oil_table",
+     "qty": 30
+    },
+    {
+     "id": "garlic",
+     "qty": 10
+    }
+   ],
+   "steps": {
+    "en": [
+     "Brown the chicken pieces with onion and garlic; add peppers and turmeric.",
+     "Add rice and 800 ml water; cover and cook on low 20 min.",
+     "Rest 10 min off the heat, fluff and serve."
+    ],
+    "fr": [
+     "Faites dorer le poulet avec oignon et ail; ajoutez poivrons et curcuma.",
+     "Ajoutez le riz et 800 ml d'eau; couvrez et cuisez à feu doux 20 min.",
+     "Reposez 10 min hors du feu, égrainez et servez."
+    ],
+    "ar": [
+     "حمر الدجاج مع البصل والثوم وأضف الفلفل والخرقوم.",
+     "أضف الأرز و800 مل ماء وغطه 20 دقيقة على نار هادئة وقدمه."
+    ]
+   }
+  },
+  {
+   "id": "tagine_potato",
+   "name": {
+    "en": "Potato tagine with olives & eggs",
+    "fr": "Tajine de pommes de terre, olives et œufs",
+    "ar": "طاجين البطاطس بالزيتون والبيض"
+   },
+   "slot": "L",
+   "servings": 4,
+   "minutes": 40,
+   "tags": [
+    "egg",
+    "veg"
+   ],
+   "items": [
+    {
+     "id": "potato",
+     "qty": 800
+    },
+    {
+     "id": "eggs",
+     "qty": 4
+    },
+    {
+     "id": "olives",
+     "qty": 80
+    },
+    {
+     "id": "onion",
+     "qty": 200
+    },
+    {
+     "id": "spice_cumin",
+     "qty": 3
+    },
+    {
+     "id": "spice_turmeric",
+     "qty": 2
+    },
+    {
+     "id": "oil_table",
+     "qty": 30
+    },
+    {
+     "id": "parsley",
+     "qty": 1
+    }
+   ],
+   "steps": {
+    "en": [
+     "Cook potato wedges with onion, spices and oil in a little water, 25 min.",
+     "Add olives; crack the eggs over and cover until set.",
+     "Scatter parsley and serve with khobz."
+    ],
+    "fr": [
+     "Cuisez les pommes de terre avec oignon, épices et huile dans un peu d'eau, 25 min.",
+     "Ajoutez les olives; cassez les œufs dessus et couvrez jusqu'à prise.",
+     "Parsemez de persil et servez avec du khobz."
+    ],
+    "ar": [
+     "اطبخ البطاطس مع البصل والتوابل والزيت في قليل من الماء 25 دقيقة.",
+     "أضف الزيتون واكسر البيض فوقها وغطها حتى ينضج وقدمه مع الخبز."
+    ]
+   }
+  },
+  {
+   "id": "tagine_lamb_raisins",
+   "name": {
+    "en": "Lamb tagine, onions & raisins",
+    "fr": "Tajine d'agneau aux oignons et raisins",
+    "ar": "طاجين الغنمي بالبصل والزبيب"
+   },
+   "slot": "L",
+   "servings": 4,
+   "minutes": 70,
+   "tags": [
+    "meat",
+    "sweet"
+   ],
+   "items": [
+    {
+     "id": "lamb",
+     "qty": 700
+    },
+    {
+     "id": "onion",
+     "qty": 500
+    },
+    {
+     "id": "raisins",
+     "qty": 100
+    },
+    {
+     "id": "almonds",
+     "qty": 50
+    },
+    {
+     "id": "spice_cinnamon",
+     "qty": 4
+    },
+    {
+     "id": "spice_ginger",
+     "qty": 3
+    },
+    {
+     "id": "oil_table",
+     "qty": 30
+    },
+    {
+     "id": "sugar",
+     "qty": 20
+    }
+   ],
+   "steps": {
+    "en": [
+     "Braise the lamb with a little onion, ginger and oil about 50 min.",
+     "Cover with the rest of the sliced onions, raisins, cinnamon and sugar; cook down 20 min until caramelised.",
+     "Top with fried almonds and serve."
+    ],
+    "fr": [
+     "Braisez l'agneau avec un peu d'oignon, gingembre et huile environ 50 min.",
+     "Couvrez du reste des oignons émincés, raisins, cannelle et sucre; compotez 20 min.",
+     "Parsemez d'amandes dorées et servez."
+    ],
+    "ar": [
+     "اطبخ الغنمي مع قليل من البصل والزنجبيل والزيت 50 دقيقة.",
+     "غطه بباقي البصل والزبيب والقرفة والسكر حتى يتكرمل وقدمه باللوز المقلي."
+    ]
+   }
+  },
+  {
+   "id": "harira",
+   "name": {
+    "en": "Harira",
+    "fr": "Harira",
+    "ar": "حريرة"
+   },
+   "slot": "D",
+   "servings": 4,
+   "minutes": 50,
+   "tags": [
+    "legume"
+   ],
+   "items": [
+    {
+     "id": "tomato",
+     "qty": 600
+    },
+    {
+     "id": "lentils",
+     "qty": 120
+    },
+    {
+     "id": "chickpeas",
+     "qty": 120
+    },
+    {
+     "id": "celery",
+     "qty": 1
+    },
+    {
+     "id": "parsley",
+     "qty": 1
+    },
+    {
+     "id": "coriander",
+     "qty": 1
+    },
+    {
+     "id": "flour",
+     "qty": 40
+    },
+    {
+     "id": "beef",
+     "qty": 120
+    },
+    {
+     "id": "spice_ginger",
+     "qty": 3
+    },
+    {
+     "id": "oil_table",
+     "qty": 20
+    },
+    {
+     "id": "khobz",
+     "qty": 2
+    },
+    {
+     "id": "dates",
+     "qty": 80
+    },
+    {
+     "id": "eggs",
+     "qty": 2
+    }
+   ],
+   "steps": {
+    "en": [
+     "Blend tomato, celery and herbs; simmer with lentils, chickpeas, beef and ginger 30 min.",
+     "Whisk flour in water (tedouira) and stir in to thicken; simmer 10 min.",
+     "Serve with khobz, dates and boiled eggs, the classic way."
+    ],
+    "fr": [
+     "Mixez tomate, céleri et herbes; mijotez avec lentilles, pois chiches, bœuf et gingembre 30 min.",
+     "Délayez la farine dans l'eau (tedouira) et incorporez pour lier; mijotez 10 min.",
+     "Servez avec khobz, dattes et œufs durs, comme il se doit."
+    ],
+    "ar": [
+     "اطحن الطماطم والكرافس والأعشاب واسلقها مع العدس والحمص واللحم والزنجبيل 30 دقيقة.",
+     "اخلط الدقيق في الماء واربط به الحريرة وقدمها مع الخبز والتمر والبيض المسلوق."
+    ]
+   }
+  },
+  {
+   "id": "chorba",
+   "name": {
+    "en": "Vermicelli soup (chorba)",
+    "fr": "Soupe de vermicelle (chorba)",
+    "ar": "شوربة الشعرية"
+   },
+   "slot": "D",
+   "servings": 4,
+   "minutes": 30,
+   "tags": [
+    "gluten"
+   ],
+   "items": [
+    {
+     "id": "vermicelli",
+     "qty": 200
+    },
+    {
+     "id": "tomato",
+     "qty": 400
+    },
+    {
+     "id": "onion",
+     "qty": 150
+    },
+    {
+     "id": "chicken",
+     "qty": 200
+    },
+    {
+     "id": "parsley",
+     "qty": 1
+    },
+    {
+     "id": "spice_turmeric",
+     "qty": 2
+    },
+    {
+     "id": "oil_table",
+     "qty": 20
+    }
+   ],
+   "steps": {
+    "en": [
+     "Simmer chicken, onion and tomato in 1.2 L water 20 min; shred the chicken.",
+     "Add vermicelli and turmeric; cook 8 min.",
+     "Serve hot with a squeeze of lemon if you have it."
+    ],
+    "fr": [
+     "Mijotez poulet, oignon et tomate dans 1,2 L d'eau 20 min; effilochez le poulet.",
+     "Ajoutez vermicelle et curcuma; cuisez 8 min.",
+     "Servez chaude avec un filet de citron si vous en avez."
+    ],
+    "ar": [
+     "اسلق الدجاج والبصل والطماطم في الماء 20 دقيقة وفتت الدجاج.",
+     "أضف الشعرية والخرقوم واطبخ 8 دقائق وقدمها ساخنة."
+    ]
+   }
+  },
+  {
+   "id": "soup_potato_carrot",
+   "name": {
+    "en": "Potato & carrot soup",
+    "fr": "Soupe pommes de terre et carottes",
+    "ar": "شوربة البطاطس والجزر"
+   },
+   "slot": "D",
+   "servings": 4,
+   "minutes": 30,
+   "tags": [
+    "veg",
+    "dairy"
+   ],
+   "items": [
+    {
+     "id": "potato",
+     "qty": 500
+    },
+    {
+     "id": "carrot",
+     "qty": 300
+    },
+    {
+     "id": "onion",
+     "qty": 150
+    },
+    {
+     "id": "milk_fresh",
+     "qty": 250
+    },
+    {
+     "id": "butter",
+     "qty": 25
+    },
+    {
+     "id": "spice_cumin",
+     "qty": 2
+    }
+   ],
+   "steps": {
+    "en": [
+     "Boil the vegetables in salted water 20 min.",
+     "Blend with milk and butter until silky; season with cumin.",
+     "Serve with khobz soldiers."
+    ],
+    "fr": [
+     "Faites bouillir les légumes dans l'eau salée 20 min.",
+     "Mixez avec lait et beurre jusqu'à velouté; assaisonnez de cumin.",
+     "Servez avec des mouillettes de khobz."
+    ],
+    "ar": [
+     "اسلق الخضرة في ماء مملح 20 دقيقة.",
+     "اطحنها مع الحليب والزبدة والكمون وقدمها مع الخبز."
+    ]
+   }
+  },
+  {
+   "id": "omelette_salad",
+   "name": {
+    "en": "Omelette & chopped salad",
+    "fr": "Omelette et salade hachée",
+    "ar": "أومليت وسلطة"
+   },
+   "slot": "D",
+   "servings": 4,
+   "minutes": 20,
+   "tags": [
+    "egg",
+    "veg"
+   ],
+   "items": [
+    {
+     "id": "eggs",
+     "qty": 8
+    },
+    {
+     "id": "cucumber",
+     "qty": 300
+    },
+    {
+     "id": "tomato",
+     "qty": 300
+    },
+    {
+     "id": "lettuce",
+     "qty": 1
+    },
+    {
+     "id": "lemon",
+     "qty": 80
+    },
+    {
+     "id": "onion",
+     "qty": 100
+    },
+    {
+     "id": "oil_olive",
+     "qty": 25
+    },
+    {
+     "id": "khobz",
+     "qty": 2
+    }
+   ],
+   "steps": {
+    "en": [
+     "Chop cucumber, tomato, onion and lettuce; dress with lemon, olive oil and salt.",
+     "Cook two large flat omelettes in olive oil.",
+     "Serve together with khobz."
+    ],
+    "fr": [
+     "Hachez concombre, tomate, oignon et laitue; assaisonnez de citron, huile d'olive et sel.",
+     "Cuisez deux grandes omelettes plates à l'huile d'olive.",
+     "Servez ensemble avec du khobz."
+    ],
+    "ar": [
+     "قطع الخيار والطماطم والبصل والخس وتبلها بالليمون وزيت الزيتون والملح.",
+     "اطبخ أومليتين كبيرتين وقدمهما مع السلطة والخبز."
+    ]
+   }
+  },
+  {
+   "id": "lentil_soup",
+   "name": {
+    "en": "Lentil soup with cumin",
+    "fr": "Soupe de lentilles au cumin",
+    "ar": "شوربة العدس بالكمون"
+   },
+   "slot": "D",
+   "servings": 4,
+   "minutes": 35,
+   "tags": [
+    "legume",
+    "veg"
+   ],
+   "items": [
+    {
+     "id": "lentils",
+     "qty": 350
+    },
+    {
+     "id": "carrot",
+     "qty": 150
+    },
+    {
+     "id": "onion",
+     "qty": 150
+    },
+    {
+     "id": "spice_cumin",
+     "qty": 4
+    },
+    {
+     "id": "oil_olive",
+     "qty": 30
+    },
+    {
+     "id": "lemon",
+     "qty": 80
+    },
+    {
+     "id": "khobz",
+     "qty": 2
+    }
+   ],
+   "steps": {
+    "en": [
+     "Simmer lentils, carrot and onion 25 min.",
+     "Blend half, stir back in; add cumin and olive oil.",
+     "Serve with lemon wedges and khobz."
+    ],
+    "fr": [
+     "Mijotez lentilles, carotte et oignon 25 min.",
+     "Mixez la moitié, réincorporez; ajoutez cumin et huile d'olive.",
+     "Servez avec des quartiers de citron et du khobz."
+    ],
+    "ar": [
+     "اسلق العدس والجزر والبصل 25 دقيقة.",
+     "اطحن النصف واخلطه وأضف الكمون وزيت الزيتون وقدمها مع الليمون والخبز."
+    ]
+   }
+  },
+  {
+   "id": "tuna_potato_salad",
+   "name": {
+    "en": "Tuna & potato salad",
+    "fr": "Salade de pommes de terre au thon",
+    "ar": "سلطة البطاطس بالتونة"
+   },
+   "slot": "D",
+   "servings": 4,
+   "minutes": 30,
+   "tags": [
+    "fish",
+    "egg"
+   ],
+   "items": [
+    {
+     "id": "potato",
+     "qty": 700
+    },
+    {
+     "id": "tuna",
+     "qty": 160
+    },
+    {
+     "id": "eggs",
+     "qty": 4
+    },
+    {
+     "id": "onion",
+     "qty": 120
+    },
+    {
+     "id": "olives",
+     "qty": 60
+    },
+    {
+     "id": "lemon",
+     "qty": 80
+    },
+    {
+     "id": "oil_olive",
+     "qty": 30
+    },
+    {
+     "id": "parsley",
+     "qty": 1
+    }
+   ],
+   "steps": {
+    "en": [
+     "Boil potatoes in their skins; peel and cube. Boil the eggs.",
+     "Flake the tuna; combine everything with onion, olives, lemon and olive oil.",
+     "Chill 15 min if you can wait."
+    ],
+    "fr": [
+     "Faites bouillir les pommes de terre avec la peau; pelez et coupez en dés. Cuisez les œufs durs.",
+     "Émiettez le thon; mélangez tout avec oignon, olives, citron et huile d'olive.",
+     "Réfrigérez 15 min si vous pouvez attendre."
+    ],
+    "ar": [
+     "اسلق البطاطس بقشرها وقطعها واسلق البيض.",
+     "فتت التونة واخلط الكل مع البصل والزيتون والليمون وزيت الزيتون."
+    ]
+   }
+  },
+  {
+   "id": "seffa",
+   "name": {
+    "en": "Seffa (sweet couscous with milk)",
+    "fr": "Seffa (couscous sucré au lait)",
+    "ar": "سفة بالحليب"
+   },
+   "slot": "D",
+   "servings": 4,
+   "minutes": 40,
+   "tags": [
+    "gluten",
+    "dairy",
+    "sweet"
+   ],
+   "items": [
+    {
+     "id": "couscous",
+     "qty": 400
+    },
+    {
+     "id": "milk_fresh",
+     "qty": 500
+    },
+    {
+     "id": "sugar",
+     "qty": 60
+    },
+    {
+     "id": "spice_cinnamon",
+     "qty": 4
+    },
+    {
+     "id": "almonds",
+     "qty": 50
+    },
+    {
+     "id": "butter",
+     "qty": 30
+    },
+    {
+     "id": "raisins",
+     "qty": 60
+    }
+   ],
+   "steps": {
+    "en": [
+     "Steam the couscous twice, working in butter and salt.",
+     "Warm the milk with sugar; steam the grain a last time over it.",
+     "Mound, dust with cinnamon and sugar, crown with fried almonds and raisins."
+    ],
+    "fr": [
+     "Cuisez le couscous à la vapeur deux fois, en incorporant beurre et sel.",
+     "Chauffez le lait avec le sucre; passez la semoule une dernière fois à la vapeur.",
+     "Dressez en dôme, saupoudrez de cannelle et de sucre, couronnez d'amandes dorées et de raisins."
+    ],
+    "ar": [
+     "فور الكسكس مرتين مع الزبدة والملح.",
+     "سخن الحليب بالسكر وفور الكسكس مرة أخيرة وقدمه بالقرفة واللوز والزبيب."
+    ]
+   }
+  },
+  {
+   "id": "chickpea_soup",
+   "name": {
+    "en": "Chickpea soup with cumin",
+    "fr": "Soupe de pois chiches au cumin",
+    "ar": "شوربة الحمص بالكمون"
+   },
+   "slot": "D",
+   "servings": 4,
+   "minutes": 45,
+   "tags": [
+    "legume",
+    "veg"
+   ],
+   "items": [
+    {
+     "id": "chickpeas",
+     "qty": 350
+    },
+    {
+     "id": "garlic",
+     "qty": 12
+    },
+    {
+     "id": "spice_cumin",
+     "qty": 4
+    },
+    {
+     "id": "oil_olive",
+     "qty": 35
+    },
+    {
+     "id": "lemon",
+     "qty": 80
+    },
+    {
+     "id": "khobz",
+     "qty": 2
+    }
+   ],
+   "steps": {
+    "en": [
+     "Soak chickpeas overnight; simmer 35 min until tender.",
+     "Crush a ladleful back in to thicken; add garlic, cumin and olive oil.",
+     "Serve with lemon and khobz."
+    ],
+    "fr": [
+     "Trempez les pois chiches une nuit; mijotez 35 min.",
+     "Écrasez une louche et réincorporez pour lier; ajoutez ail, cumin et huile d'olive.",
+     "Servez avec citron et khobz."
+    ],
+    "ar": [
+     "انقع الحمص ليلة واسلقه 35 دقيقة.",
+     "اهرس مغرفة وارجعها للقدر وأضف الثوم والكمون وزيت الزيتون وقدمها مع الليمون والخبز."
+    ]
+   }
+  },
+  {
+   "id": "zaalouk_bread",
+   "name": {
+    "en": "Zaalouk, bread & cheese",
+    "fr": "Zaalouk, pain et fromage",
+    "ar": "زعلوك وخبز وجبن"
+   },
+   "slot": "D",
+   "servings": 4,
+   "minutes": 30,
+   "tags": [
+    "veg",
+    "dairy"
+   ],
+   "items": [
+    {
+     "id": "eggplant",
+     "qty": 700
+    },
+    {
+     "id": "tomato",
+     "qty": 500
+    },
+    {
+     "id": "garlic",
+     "qty": 12
+    },
+    {
+     "id": "oil_olive",
+     "qty": 40
+    },
+    {
+     "id": "spice_cumin",
+     "qty": 3
+    },
+    {
+     "id": "spice_paprika",
+     "qty": 3
+    },
+    {
+     "id": "khobz",
+     "qty": 3
+    },
+    {
+     "id": "cheese_edam",
+     "qty": 120
+    }
+   ],
+   "steps": {
+    "en": [
+     "Cook the zaalouk as a thick, spoonable salad, 20 min of mashing and reducing.",
+     "Serve warm with khobz and slices of edam.",
+     "Light dinner; the cheese carries the protein."
+    ],
+    "fr": [
+     "Cuisez le zaalouk en salade épaisse, 20 min en écrasant et réduisant.",
+     "Servez tiède avec khobz et tranches d'edam.",
+     "Dîner léger; le fromage apporte les protéines."
+    ],
+    "ar": [
+     "اطبخ الزعلوك حتى يتكاثف 20 دقيقة.",
+     "قدمه دافئا مع الخبز وشرائح الجبن الأحمر."
+    ]
+   }
+  },
+  {
+   "id": "light_lben",
+   "name": {
+    "en": "Khobz, lben, dates & cheese",
+    "fr": "Khobz, lben, dattes et fromage",
+    "ar": "خبز ولبن وتمر وجبن"
+   },
+   "slot": "D",
+   "servings": 2,
+   "minutes": 5,
+   "tags": [
+    "dairy",
+    "gluten",
+    "sweet"
+   ],
+   "items": [
+    {
+     "id": "khobz",
+     "qty": 2
+    },
+    {
+     "id": "lben",
+     "qty": 500
+    },
+    {
+     "id": "dates",
+     "qty": 80
+    },
+    {
+     "id": "cheese_portions",
+     "qty": 4
+    },
+    {
+     "id": "olives",
+     "qty": 50
+    }
+   ],
+   "steps": {
+    "en": [
+     "Pour the lben cold.",
+     "Lay out khobz, dates, cheese and olives.",
+     "The no-cook night. Every Moroccan kitchen knows it."
+    ],
+    "fr": [
+     "Versez le lben bien froid.",
+     "Disposez khobz, dattes, fromage et olives.",
+     "La soirée sans cuisson. Toutes les cuisines marocaines la connaissent."
+    ],
+    "ar": [
+     "اسكب اللبن باردا.",
+     "قدم الخبز والتمر والجبن والزيتون. ليلة بدون طبخ."
+    ]
+   }
+  },
+  {
+   "id": "fish_sardines_salad",
+   "name": {
+    "en": "Grilled sardines & salad",
+    "fr": "Sardines grillées et salade",
+    "ar": "سردين مشوي وسلطة"
+   },
+   "slot": "D",
+   "servings": 4,
+   "minutes": 25,
+   "tags": [
+    "fish",
+    "veg"
+   ],
+   "items": [
+    {
+     "id": "sardines",
+     "qty": 800
+    },
+    {
+     "id": "lettuce",
+     "qty": 1
+    },
+    {
+     "id": "tomato",
+     "qty": 300
+    },
+    {
+     "id": "cucumber",
+     "qty": 250
+    },
+    {
+     "id": "onion",
+     "qty": 100
+    },
+    {
+     "id": "lemon",
+     "qty": 100
+    },
+    {
+     "id": "oil_olive",
+     "qty": 25
+    },
+    {
+     "id": "spice_cumin",
+     "qty": 2
+    },
+    {
+     "id": "khobz",
+     "qty": 2
+    }
+   ],
+   "steps": {
+    "en": [
+     "Salt the sardines with cumin; grill or pan-fry 3 min a side.",
+     "Chop the salad and dress with lemon and olive oil.",
+     "Serve with khobz."
+    ],
+    "fr": [
+     "Salez les sardines au cumin; grillez ou poêlez 3 min par face.",
+     "Hachez la salade et assaisonnez de citron et d'huile d'olive.",
+     "Servez avec du khobz."
+    ],
+    "ar": [
+     "ملح السردين بالكمون واشوه 3 دقائق لكل جهة.",
+     "قطع السلطة وتبلها بالليمون وزيت الزيتون وقدمها مع الخبز."
+    ]
+   }
+  },
+  {
+   "id": "bissara_dinner",
+   "name": {
+    "en": "Bissara & boiled eggs",
+    "fr": "Bissara et œufs durs",
+    "ar": "بيصارة وبيض مسلوق"
+   },
+   "slot": "D",
+   "servings": 4,
+   "minutes": 40,
+   "tags": [
+    "legume",
+    "egg",
+    "veg"
+   ],
+   "items": [
+    {
+     "id": "split_peas",
+     "qty": 350
+    },
+    {
+     "id": "eggs",
+     "qty": 4
+    },
+    {
+     "id": "garlic",
+     "qty": 12
+    },
+    {
+     "id": "spice_cumin",
+     "qty": 4
+    },
+    {
+     "id": "oil_olive",
+     "qty": 40
+    },
+    {
+     "id": "khobz",
+     "qty": 3
+    }
+   ],
+   "steps": {
+    "en": [
+     "Cook the bissara thick, 30 min of simmering.",
+     "Boil the eggs; halve them over each bowl.",
+     "Finish with cumin and a strong pour of olive oil."
+    ],
+    "fr": [
+     "Cuisez la bissara épaisse, 30 min de mijotage.",
+     "Faites cuire les œufs durs; coupez-les en deux sur chaque bol.",
+     "Finissez avec cumin et un bon filet d'huile d'olive."
+    ],
+    "ar": [
+     "اطبخ البيصارة سميكة 30 دقيقة.",
+     "اسلق البيض وقطعه فوق كل صحن وأضف الكمون وزيت الزيتون."
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Mida \u2014 meal planner for Morocco",
+  "short_name": "Mida",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#171310",
+  "theme_color": "#171310",
+  "description": "Your week of meals, inside your budget, priced for Marjane, Carrefour, BIM and the souk.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/Icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/Icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

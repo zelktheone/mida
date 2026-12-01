@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mida mark: a saffron bowl (the mida table) on the night-kitchen ground.
+     Simple vector so the repo needs no binary icon files; store icons get
+     generated with flutter_launcher_icons before release. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#F2A93B"
+        android:pathData="M24,44 L84,44 L84,50 L24,50 Z"/>
+    <path
+        android:fillColor="#F2A93B"
+        android:pathData="M28,50 A26,20 0 0,0 80,50 Z"/>
+    <path
+        android:fillColor="#37BFA0"
+        android:pathData="M44,70 L64,70 L64,74 L44,74 Z"/>
+    <path
+        android:fillColor="#F2A93B"
+        android:pathData="M38,34 A16,8 0 0,1 70,34 L66,34 A12,5.5 0 0,0 42,34 Z"/>
+</vector>
