@@ -1,7 +1,7 @@
 name: mida
 description: "Mida — your week of meals, inside your budget. A local-first meal planner priced for Moroccan stores (Marjane, Carrefour, BIM, souk)."
 publish_to: "none"
-version: 1.0.0+1
+version: 2.1.0+3
 
 environment:
   sdk: ">=3.5.0 <4.0.0"
